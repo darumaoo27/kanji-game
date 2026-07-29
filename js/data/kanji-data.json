@@ -1,0 +1,6679 @@
+[
+  {
+    "char": "一",
+    "grade": 1,
+    "strokeCount": 1,
+    "kun": [
+      "ひと",
+      "ひと.つ"
+    ],
+    "on": [
+      "イチ",
+      "イツ"
+    ],
+    "meaningsEn": [
+      "one",
+      "one radical (no.1)"
+    ],
+    "examples": [
+      {
+        "word": "一足",
+        "reading": "いっそく"
+      },
+      {
+        "word": "一線",
+        "reading": "いっせん"
+      }
+    ]
+  },
+  {
+    "char": "右",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "みぎ"
+    ],
+    "on": [
+      "ウ",
+      "ユウ"
+    ],
+    "meaningsEn": [
+      "right"
+    ],
+    "examples": [
+      {
+        "word": "右下",
+        "reading": "みぎした"
+      },
+      {
+        "word": "右左",
+        "reading": "みぎひだり"
+      }
+    ]
+  },
+  {
+    "char": "雨",
+    "grade": 1,
+    "strokeCount": 8,
+    "kun": [
+      "さめ",
+      "あま",
+      "あめ"
+    ],
+    "on": [
+      "ウ"
+    ],
+    "meaningsEn": [
+      "rain"
+    ],
+    "examples": [
+      {
+        "word": "雨後",
+        "reading": "うご"
+      },
+      {
+        "word": "多雨",
+        "reading": "たう"
+      }
+    ]
+  },
+  {
+    "char": "円",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "まど",
+      "まど.か",
+      "まる",
+      "まる.い",
+      "まろ.やか"
+    ],
+    "on": [
+      "エン"
+    ],
+    "meaningsEn": [
+      "circle",
+      "round",
+      "yen"
+    ],
+    "examples": [
+      {
+        "word": "千円",
+        "reading": "せんえん"
+      },
+      {
+        "word": "だ円",
+        "reading": "だえん"
+      }
+    ]
+  },
+  {
+    "char": "王",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [],
+    "on": [
+      "-ノウ",
+      "オウ"
+    ],
+    "meaningsEn": [
+      "king",
+      "magnate",
+      "rule"
+    ],
+    "examples": [
+      {
+        "word": "王手",
+        "reading": "おうて"
+      },
+      {
+        "word": "王朝",
+        "reading": "おうちょう"
+      }
+    ]
+  },
+  {
+    "char": "音",
+    "grade": 1,
+    "strokeCount": 9,
+    "kun": [
+      "おと",
+      "ね"
+    ],
+    "on": [
+      "-ノン",
+      "イン",
+      "オン"
+    ],
+    "meaningsEn": [
+      "noise",
+      "sound"
+    ],
+    "examples": [
+      {
+        "word": "子音",
+        "reading": "しいん"
+      },
+      {
+        "word": "音楽",
+        "reading": "おんがく"
+      }
+    ]
+  },
+  {
+    "char": "下",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "くだ.す",
+      "お.りる",
+      "お.ろす",
+      "くだ.さる",
+      "くだ.す",
+      "くだ.り",
+      "くだ.る",
+      "さ.がる",
+      "さ.げる",
+      "した",
+      "しも",
+      "もと"
+    ],
+    "on": [
+      "カ",
+      "ゲ"
+    ],
+    "meaningsEn": [
+      "below",
+      "descend",
+      "down",
+      "give",
+      "inferior",
+      "low"
+    ],
+    "examples": [
+      {
+        "word": "下馬",
+        "reading": "げば"
+      },
+      {
+        "word": "川下",
+        "reading": "かわしも"
+      }
+    ]
+  },
+  {
+    "char": "火",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "び",
+      "ひ",
+      "ほ"
+    ],
+    "on": [
+      "カ"
+    ],
+    "meaningsEn": [
+      "fire"
+    ],
+    "examples": [
+      {
+        "word": "火星",
+        "reading": "かせい"
+      },
+      {
+        "word": "火曜",
+        "reading": "かよう"
+      }
+    ]
+  },
+  {
+    "char": "花",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "はな"
+    ],
+    "on": [
+      "カ",
+      "ケ"
+    ],
+    "meaningsEn": [
+      "flower"
+    ],
+    "examples": [
+      {
+        "word": "切花",
+        "reading": "きりばな"
+      },
+      {
+        "word": "花火",
+        "reading": "はなび"
+      }
+    ]
+  },
+  {
+    "char": "貝",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "かい"
+    ],
+    "on": [
+      "バイ"
+    ],
+    "meaningsEn": [
+      "shellfish"
+    ],
+    "examples": [
+      {
+        "word": "魚貝",
+        "reading": "ぎょかい"
+      }
+    ]
+  },
+  {
+    "char": "学",
+    "grade": 1,
+    "strokeCount": 8,
+    "kun": [
+      "まな.ぶ"
+    ],
+    "on": [
+      "ガク"
+    ],
+    "meaningsEn": [
+      "learning",
+      "science",
+      "study"
+    ],
+    "examples": [
+      {
+        "word": "教学",
+        "reading": "きょうがく"
+      },
+      {
+        "word": "工学",
+        "reading": "こうがく"
+      }
+    ]
+  },
+  {
+    "char": "気",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "き"
+    ],
+    "on": [
+      "キ",
+      "ケ"
+    ],
+    "meaningsEn": [
+      "air",
+      "atmosphere",
+      "mind",
+      "mood",
+      "spirit"
+    ],
+    "examples": [
+      {
+        "word": "気前",
+        "reading": "きまえ"
+      },
+      {
+        "word": "外気",
+        "reading": "がいき"
+      }
+    ]
+  },
+  {
+    "char": "九",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "ここの",
+      "ここの.つ"
+    ],
+    "on": [
+      "キュウ",
+      "ク"
+    ],
+    "meaningsEn": [
+      "nine"
+    ],
+    "examples": [
+      {
+        "word": "一九",
+        "reading": "じゅうきゅう"
+      },
+      {
+        "word": "十九",
+        "reading": "じゅうきゅう"
+      }
+    ]
+  },
+  {
+    "char": "休",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "やす.まる",
+      "やす.む",
+      "やす.める"
+    ],
+    "on": [
+      "キュウ"
+    ],
+    "meaningsEn": [
+      "day off",
+      "rest",
+      "retire",
+      "sleep"
+    ],
+    "examples": [
+      {
+        "word": "休校",
+        "reading": "きゅうこう"
+      },
+      {
+        "word": "休学",
+        "reading": "きゅうがく"
+      }
+    ]
+  },
+  {
+    "char": "玉",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "だま",
+      "たま",
+      "たま"
+    ],
+    "on": [
+      "ギョク"
+    ],
+    "meaningsEn": [
+      "ball",
+      "jewel"
+    ],
+    "examples": [
+      {
+        "word": "手玉",
+        "reading": "てだま"
+      },
+      {
+        "word": "親玉",
+        "reading": "おやだま"
+      }
+    ]
+  },
+  {
+    "char": "金",
+    "grade": 1,
+    "strokeCount": 8,
+    "kun": [
+      "がね",
+      "かな",
+      "かね"
+    ],
+    "on": [
+      "キン",
+      "コン",
+      "ゴン"
+    ],
+    "meaningsEn": [
+      "gold"
+    ],
+    "examples": [
+      {
+        "word": "金曜",
+        "reading": "きんよう"
+      },
+      {
+        "word": "金星",
+        "reading": "きんせい"
+      }
+    ]
+  },
+  {
+    "char": "空",
+    "grade": 1,
+    "strokeCount": 8,
+    "kun": [
+      "あ.き",
+      "あ.く",
+      "あ.ける",
+      "から",
+      "す.かす",
+      "す.く",
+      "そら",
+      "むな.しい"
+    ],
+    "on": [
+      "クウ"
+    ],
+    "meaningsEn": [
+      "empty",
+      "sky",
+      "vacant",
+      "vacuum",
+      "void"
+    ],
+    "examples": [
+      {
+        "word": "空母",
+        "reading": "くうぼ"
+      },
+      {
+        "word": "青空",
+        "reading": "あおぞら"
+      }
+    ]
+  },
+  {
+    "char": "月",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "つき"
+    ],
+    "on": [
+      "ガツ",
+      "ゲツ"
+    ],
+    "meaningsEn": [
+      "month",
+      "moon"
+    ],
+    "examples": [
+      {
+        "word": "月曜",
+        "reading": "げつよう"
+      },
+      {
+        "word": "月内",
+        "reading": "げつない"
+      }
+    ]
+  },
+  {
+    "char": "犬",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "いぬ",
+      "いぬ"
+    ],
+    "on": [
+      "ケン"
+    ],
+    "meaningsEn": [
+      "dog"
+    ],
+    "examples": [
+      {
+        "word": "番犬",
+        "reading": "ばんけん"
+      },
+      {
+        "word": "野犬",
+        "reading": "やけん"
+      }
+    ]
+  },
+  {
+    "char": "見",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "み.える",
+      "み.せる",
+      "み.る"
+    ],
+    "on": [
+      "ケン"
+    ],
+    "meaningsEn": [
+      "chances",
+      "hopes",
+      "idea",
+      "look at",
+      "opinion",
+      "see",
+      "visible"
+    ],
+    "examples": [
+      {
+        "word": "二見",
+        "reading": "ふたみ"
+      },
+      {
+        "word": "月見",
+        "reading": "つきみ"
+      }
+    ]
+  },
+  {
+    "char": "五",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "いつ",
+      "いつ.つ"
+    ],
+    "on": [
+      "ゴ"
+    ],
+    "meaningsEn": [
+      "five"
+    ],
+    "examples": [
+      {
+        "word": "一五",
+        "reading": "じゅうご"
+      },
+      {
+        "word": "十五",
+        "reading": "じゅうご"
+      }
+    ]
+  },
+  {
+    "char": "口",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "くち"
+    ],
+    "on": [
+      "ク",
+      "コウ"
+    ],
+    "meaningsEn": [
+      "mouth"
+    ],
+    "examples": [
+      {
+        "word": "口角",
+        "reading": "こうかく"
+      },
+      {
+        "word": "水口",
+        "reading": "みずぐち"
+      }
+    ]
+  },
+  {
+    "char": "校",
+    "grade": 1,
+    "strokeCount": 10,
+    "kun": [],
+    "on": [
+      "キョウ",
+      "コウ"
+    ],
+    "meaningsEn": [
+      "correction",
+      "exam",
+      "printing",
+      "proof",
+      "school"
+    ],
+    "examples": [
+      {
+        "word": "休校",
+        "reading": "きゅうこう"
+      },
+      {
+        "word": "母校",
+        "reading": "ぼこう"
+      }
+    ]
+  },
+  {
+    "char": "左",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "ひだり"
+    ],
+    "on": [
+      "サ",
+      "シャ"
+    ],
+    "meaningsEn": [
+      "left"
+    ],
+    "examples": [
+      {
+        "word": "左方",
+        "reading": "さほう"
+      },
+      {
+        "word": "右左",
+        "reading": "みぎひだり"
+      }
+    ]
+  },
+  {
+    "char": "三",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "み",
+      "み.つ",
+      "みっ.つ"
+    ],
+    "on": [
+      "サン",
+      "ゾウ"
+    ],
+    "meaningsEn": [
+      "three"
+    ],
+    "examples": [
+      {
+        "word": "三体",
+        "reading": "さんたい"
+      },
+      {
+        "word": "三女",
+        "reading": "さんじょ"
+      }
+    ]
+  },
+  {
+    "char": "山",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "やま"
+    ],
+    "on": [
+      "サン",
+      "セン"
+    ],
+    "meaningsEn": [
+      "mountain"
+    ],
+    "examples": [
+      {
+        "word": "山間",
+        "reading": "さんかん"
+      },
+      {
+        "word": "遠山",
+        "reading": "えんざん"
+      }
+    ]
+  },
+  {
+    "char": "子",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "こ",
+      "こ",
+      "ね"
+    ],
+    "on": [
+      "シ",
+      "ス",
+      "ツ"
+    ],
+    "meaningsEn": [
+      "11PM-1AM",
+      "child",
+      "first sign of Chinese zodiac",
+      "sign of the rat"
+    ],
+    "examples": [
+      {
+        "word": "原子",
+        "reading": "げんし"
+      },
+      {
+        "word": "赤子",
+        "reading": "あかご"
+      }
+    ]
+  },
+  {
+    "char": "四",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "よ",
+      "よ.つ",
+      "よっ.つ",
+      "よん"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "four"
+    ],
+    "examples": [
+      {
+        "word": "四国",
+        "reading": "しこく"
+      },
+      {
+        "word": "四本",
+        "reading": "よんほん"
+      }
+    ]
+  },
+  {
+    "char": "糸",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "いと"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "thread"
+    ],
+    "examples": [
+      {
+        "word": "金糸",
+        "reading": "きんし"
+      },
+      {
+        "word": "生糸",
+        "reading": "きいと"
+      }
+    ]
+  },
+  {
+    "char": "字",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "な",
+      "あざ",
+      "あざな"
+    ],
+    "on": [
+      "ジ"
+    ],
+    "meaningsEn": [
+      "character",
+      "letter",
+      "section of village",
+      "word"
+    ],
+    "examples": [
+      {
+        "word": "点字",
+        "reading": "てんじ"
+      },
+      {
+        "word": "字引",
+        "reading": "じびき"
+      }
+    ]
+  },
+  {
+    "char": "耳",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "みみ"
+    ],
+    "on": [
+      "ジ"
+    ],
+    "meaningsEn": [
+      "ear"
+    ],
+    "examples": [
+      {
+        "word": "耳元",
+        "reading": "みみもと"
+      },
+      {
+        "word": "内耳",
+        "reading": "ないじ"
+      }
+    ]
+  },
+  {
+    "char": "七",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "なな",
+      "なな.つ",
+      "なの"
+    ],
+    "on": [
+      "シチ"
+    ],
+    "meaningsEn": [
+      "seven"
+    ],
+    "examples": [
+      {
+        "word": "七時",
+        "reading": "しちじ"
+      },
+      {
+        "word": "一七",
+        "reading": "じゅうしち"
+      }
+    ]
+  },
+  {
+    "char": "車",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "くるま"
+    ],
+    "on": [
+      "シャ"
+    ],
+    "meaningsEn": [
+      "car"
+    ],
+    "examples": [
+      {
+        "word": "車内",
+        "reading": "しゃない"
+      },
+      {
+        "word": "新車",
+        "reading": "しんしゃ"
+      }
+    ]
+  },
+  {
+    "char": "手",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "て",
+      "た",
+      "て",
+      "て"
+    ],
+    "on": [
+      "シュ",
+      "ズ"
+    ],
+    "meaningsEn": [
+      "hand"
+    ],
+    "examples": [
+      {
+        "word": "買手",
+        "reading": "かいて"
+      },
+      {
+        "word": "王手",
+        "reading": "おうて"
+      }
+    ]
+  },
+  {
+    "char": "十",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "そ",
+      "と",
+      "とお"
+    ],
+    "on": [
+      "ジッ",
+      "ジュウ",
+      "ジュッ"
+    ],
+    "meaningsEn": [
+      "ten"
+    ],
+    "examples": [
+      {
+        "word": "十万",
+        "reading": "じゅうまん"
+      },
+      {
+        "word": "十四",
+        "reading": "じゅうし"
+      }
+    ]
+  },
+  {
+    "char": "出",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "だ.す",
+      "で",
+      "い.だす",
+      "い.でる",
+      "だ.す",
+      "で.る"
+    ],
+    "on": [
+      "シュツ",
+      "スイ"
+    ],
+    "meaningsEn": [
+      "come out",
+      "exit",
+      "go out",
+      "leave",
+      "protrude",
+      "put out"
+    ],
+    "examples": [
+      {
+        "word": "売出",
+        "reading": "うりだし"
+      },
+      {
+        "word": "出土",
+        "reading": "しゅつど"
+      }
+    ]
+  },
+  {
+    "char": "女",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "おんな",
+      "め"
+    ],
+    "on": [
+      "ジョ",
+      "ニョ",
+      "ニョウ"
+    ],
+    "meaningsEn": [
+      "female",
+      "woman"
+    ],
+    "examples": [
+      {
+        "word": "女声",
+        "reading": "じょせい"
+      },
+      {
+        "word": "王女",
+        "reading": "おうじょ"
+      }
+    ]
+  },
+  {
+    "char": "小",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "お",
+      "こ",
+      "さ",
+      "ちい.さい"
+    ],
+    "on": [
+      "ショウ"
+    ],
+    "meaningsEn": [
+      "little",
+      "small"
+    ],
+    "examples": [
+      {
+        "word": "小手",
+        "reading": "こて"
+      },
+      {
+        "word": "小雪",
+        "reading": "こゆき"
+      }
+    ]
+  },
+  {
+    "char": "上",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "あ.がり",
+      "あ.がる",
+      "あ.げる",
+      "うえ",
+      "あ.がり",
+      "あ.がる",
+      "あ.げる",
+      "うえ",
+      "うわ",
+      "かみ",
+      "たてまつ.る",
+      "のぼ.す",
+      "のぼ.せる",
+      "のぼ.り",
+      "のぼ.る"
+    ],
+    "on": [
+      "シャン",
+      "ショウ",
+      "ジョウ"
+    ],
+    "meaningsEn": [
+      "above",
+      "up"
+    ],
+    "examples": [
+      {
+        "word": "上海",
+        "reading": "シャンハイ"
+      },
+      {
+        "word": "北上",
+        "reading": "ほくじょう"
+      }
+    ]
+  },
+  {
+    "char": "森",
+    "grade": 1,
+    "strokeCount": 12,
+    "kun": [
+      "もり"
+    ],
+    "on": [
+      "シン"
+    ],
+    "meaningsEn": [
+      "forest",
+      "woods"
+    ],
+    "examples": [
+      {
+        "word": "森林",
+        "reading": "しんりん"
+      }
+    ]
+  },
+  {
+    "char": "人",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "と",
+      "り",
+      "ひと"
+    ],
+    "on": [
+      "ジン",
+      "ニン"
+    ],
+    "meaningsEn": [
+      "person"
+    ],
+    "examples": [
+      {
+        "word": "人生",
+        "reading": "じんせい"
+      },
+      {
+        "word": "米人",
+        "reading": "べいじん"
+      }
+    ]
+  },
+  {
+    "char": "水",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "みず",
+      "みず"
+    ],
+    "on": [
+      "スイ"
+    ],
+    "meaningsEn": [
+      "water"
+    ],
+    "examples": [
+      {
+        "word": "水田",
+        "reading": "すいでん"
+      },
+      {
+        "word": "水星",
+        "reading": "すいせい"
+      }
+    ]
+  },
+  {
+    "char": "正",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "ただ.しい",
+      "ただ.す",
+      "まさ",
+      "まさ.に"
+    ],
+    "on": [
+      "ショウ",
+      "セイ"
+    ],
+    "meaningsEn": [
+      "10**40",
+      "correct",
+      "justice",
+      "righteous"
+    ],
+    "examples": [
+      {
+        "word": "正木",
+        "reading": "マサキ"
+      },
+      {
+        "word": "正答",
+        "reading": "せいとう"
+      }
+    ]
+  },
+  {
+    "char": "生",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "う",
+      "い.かす",
+      "い.きる",
+      "い.ける",
+      "う.まれ",
+      "う.まれる",
+      "う.む",
+      "うま.れる",
+      "うまれ",
+      "お.う",
+      "き",
+      "な.す",
+      "な.る",
+      "なま",
+      "なま",
+      "は.える",
+      "は.やす",
+      "む.す"
+    ],
+    "on": [
+      "ショウ",
+      "セイ"
+    ],
+    "meaningsEn": [
+      "birth",
+      "genuine",
+      "life"
+    ],
+    "examples": [
+      {
+        "word": "人生",
+        "reading": "じんせい"
+      },
+      {
+        "word": "出生",
+        "reading": "しゅっせい"
+      }
+    ]
+  },
+  {
+    "char": "青",
+    "grade": 1,
+    "strokeCount": 8,
+    "kun": [
+      "あお",
+      "あお",
+      "あお.い"
+    ],
+    "on": [
+      "ショウ",
+      "セイ"
+    ],
+    "meaningsEn": [
+      "blue",
+      "green"
+    ],
+    "examples": [
+      {
+        "word": "青色",
+        "reading": "あおいろ"
+      },
+      {
+        "word": "青空",
+        "reading": "あおぞら"
+      }
+    ]
+  },
+  {
+    "char": "夕",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "ゆう"
+    ],
+    "on": [
+      "セキ"
+    ],
+    "meaningsEn": [
+      "evening"
+    ],
+    "examples": [
+      {
+        "word": "夕立",
+        "reading": "ゆうだち"
+      },
+      {
+        "word": "夕方",
+        "reading": "ゆうがた"
+      }
+    ]
+  },
+  {
+    "char": "石",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "いし"
+    ],
+    "on": [
+      "コク",
+      "シャク",
+      "セキ"
+    ],
+    "meaningsEn": [
+      "stone"
+    ],
+    "examples": [
+      {
+        "word": "石組",
+        "reading": "いしぐみ"
+      },
+      {
+        "word": "土石",
+        "reading": "どせき"
+      }
+    ]
+  },
+  {
+    "char": "赤",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "あか",
+      "あか",
+      "あか.い",
+      "あか.らむ",
+      "あか.らめる"
+    ],
+    "on": [
+      "シャク",
+      "セキ"
+    ],
+    "meaningsEn": [
+      "red"
+    ],
+    "examples": [
+      {
+        "word": "赤子",
+        "reading": "あかご"
+      },
+      {
+        "word": "赤道",
+        "reading": "せきどう"
+      }
+    ]
+  },
+  {
+    "char": "千",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "ち"
+    ],
+    "on": [
+      "セン"
+    ],
+    "meaningsEn": [
+      "thousand"
+    ],
+    "examples": [
+      {
+        "word": "千円",
+        "reading": "せんえん"
+      },
+      {
+        "word": "何千",
+        "reading": "なんぜん"
+      }
+    ]
+  },
+  {
+    "char": "川",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "かわ"
+    ],
+    "on": [
+      "セン"
+    ],
+    "meaningsEn": [
+      "river",
+      "river or three-stroke river radical (no. 47)",
+      "stream"
+    ],
+    "examples": [
+      {
+        "word": "川風",
+        "reading": "かわかぜ"
+      },
+      {
+        "word": "川下",
+        "reading": "かわしも"
+      }
+    ]
+  },
+  {
+    "char": "先",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "さき",
+      "ま.ず"
+    ],
+    "on": [
+      "セン"
+    ],
+    "meaningsEn": [
+      "ahead",
+      "before",
+      "future",
+      "precedence",
+      "previous"
+    ],
+    "examples": [
+      {
+        "word": "春先",
+        "reading": "はるさき"
+      },
+      {
+        "word": "先高",
+        "reading": "さきだか"
+      }
+    ]
+  },
+  {
+    "char": "早",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "さ",
+      "はや",
+      "はや",
+      "はや.い",
+      "はや.まる",
+      "はや.める"
+    ],
+    "on": [
+      "サッ",
+      "ソウ"
+    ],
+    "meaningsEn": [
+      "early",
+      "fast"
+    ],
+    "examples": [
+      {
+        "word": "早朝",
+        "reading": "そうちょう"
+      },
+      {
+        "word": "早春",
+        "reading": "そうしゅん"
+      }
+    ]
+  },
+  {
+    "char": "草",
+    "grade": 1,
+    "strokeCount": 9,
+    "kun": [
+      "ぐさ",
+      "くさ",
+      "くさ"
+    ],
+    "on": [
+      "ソウ"
+    ],
+    "meaningsEn": [
+      "draft",
+      "grass",
+      "herbs",
+      "pasture",
+      "weeds",
+      "write"
+    ],
+    "examples": [
+      {
+        "word": "夏草",
+        "reading": "なつくさ"
+      },
+      {
+        "word": "草花",
+        "reading": "くさばな"
+      }
+    ]
+  },
+  {
+    "char": "足",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "あし",
+      "た.す",
+      "た.りる",
+      "た.る"
+    ],
+    "on": [
+      "ソク"
+    ],
+    "meaningsEn": [
+      "be sufficient",
+      "counter for pairs of footwear",
+      "foot",
+      "leg"
+    ],
+    "examples": [
+      {
+        "word": "一足",
+        "reading": "いっそく"
+      },
+      {
+        "word": "足首",
+        "reading": "あしくび"
+      }
+    ]
+  },
+  {
+    "char": "村",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "むら"
+    ],
+    "on": [
+      "ソン"
+    ],
+    "meaningsEn": [
+      "town",
+      "village"
+    ],
+    "examples": [
+      {
+        "word": "山村",
+        "reading": "さんそん"
+      },
+      {
+        "word": "町村",
+        "reading": "ちょうそん"
+      }
+    ]
+  },
+  {
+    "char": "大",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "おお.いに",
+      "おお",
+      "おお.きい"
+    ],
+    "on": [
+      "タイ",
+      "ダイ"
+    ],
+    "meaningsEn": [
+      "big",
+      "large"
+    ],
+    "examples": [
+      {
+        "word": "大公",
+        "reading": "たいこう"
+      },
+      {
+        "word": "大麦",
+        "reading": "おおむぎ"
+      }
+    ]
+  },
+  {
+    "char": "男",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "お",
+      "おとこ"
+    ],
+    "on": [
+      "ダン",
+      "ナン"
+    ],
+    "meaningsEn": [
+      "male"
+    ],
+    "examples": [
+      {
+        "word": "男声",
+        "reading": "だんせい"
+      },
+      {
+        "word": "年男",
+        "reading": "としおとこ"
+      }
+    ]
+  },
+  {
+    "char": "竹",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "たけ"
+    ],
+    "on": [
+      "チク"
+    ],
+    "meaningsEn": [
+      "bamboo"
+    ],
+    "examples": [
+      {
+        "word": "青竹",
+        "reading": "あおだけ"
+      },
+      {
+        "word": "小竹",
+        "reading": "ささ"
+      }
+    ]
+  },
+  {
+    "char": "中",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "あた.る",
+      "うち",
+      "なか"
+    ],
+    "on": [
+      "チュウ"
+    ],
+    "meaningsEn": [
+      "center",
+      "in",
+      "inside",
+      "mean",
+      "middle"
+    ],
+    "examples": [
+      {
+        "word": "中東",
+        "reading": "ちゅうとう"
+      },
+      {
+        "word": "中京",
+        "reading": "ちゅうきょう"
+      }
+    ]
+  },
+  {
+    "char": "虫",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "むし"
+    ],
+    "on": [
+      "キ",
+      "チュウ"
+    ],
+    "meaningsEn": [
+      "bug",
+      "insect",
+      "temper"
+    ],
+    "examples": [
+      {
+        "word": "弱虫",
+        "reading": "よわむし"
+      },
+      {
+        "word": "毛虫",
+        "reading": "けむし"
+      }
+    ]
+  },
+  {
+    "char": "町",
+    "grade": 1,
+    "strokeCount": 7,
+    "kun": [
+      "まち"
+    ],
+    "on": [
+      "チョウ"
+    ],
+    "meaningsEn": [
+      "block",
+      "street",
+      "town",
+      "village"
+    ],
+    "examples": [
+      {
+        "word": "室町",
+        "reading": "むろまち"
+      },
+      {
+        "word": "町中",
+        "reading": "まちなか"
+      }
+    ]
+  },
+  {
+    "char": "天",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "あま",
+      "あまつ",
+      "あめ"
+    ],
+    "on": [
+      "テン"
+    ],
+    "meaningsEn": [
+      "heavens",
+      "imperial",
+      "sky"
+    ],
+    "examples": [
+      {
+        "word": "天台",
+        "reading": "てんだい"
+      },
+      {
+        "word": "天文",
+        "reading": "てんもん"
+      }
+    ]
+  },
+  {
+    "char": "田",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "た"
+    ],
+    "on": [
+      "デン"
+    ],
+    "meaningsEn": [
+      "rice field",
+      "rice paddy"
+    ],
+    "examples": [
+      {
+        "word": "水田",
+        "reading": "すいでん"
+      },
+      {
+        "word": "青田",
+        "reading": "あおた"
+      }
+    ]
+  },
+  {
+    "char": "土",
+    "grade": 1,
+    "strokeCount": 3,
+    "kun": [
+      "つち"
+    ],
+    "on": [
+      "ト",
+      "ド"
+    ],
+    "meaningsEn": [
+      "Turkey",
+      "earth",
+      "ground",
+      "soil"
+    ],
+    "examples": [
+      {
+        "word": "土曜",
+        "reading": "どよう"
+      },
+      {
+        "word": "土星",
+        "reading": "どせい"
+      }
+    ]
+  },
+  {
+    "char": "二",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "ふた",
+      "ふた.つ",
+      "ふたたび"
+    ],
+    "on": [
+      "ジ",
+      "ニ"
+    ],
+    "meaningsEn": [
+      "two",
+      "two radical (no. 7)"
+    ],
+    "examples": [
+      {
+        "word": "二目",
+        "reading": "ふため"
+      },
+      {
+        "word": "二見",
+        "reading": "ふたみ"
+      }
+    ]
+  },
+  {
+    "char": "日",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "か",
+      "び",
+      "ひ"
+    ],
+    "on": [
+      "ジツ",
+      "ニチ"
+    ],
+    "meaningsEn": [
+      "Japan",
+      "counter for days",
+      "day",
+      "sun"
+    ],
+    "examples": [
+      {
+        "word": "日本",
+        "reading": "にほん"
+      },
+      {
+        "word": "元日",
+        "reading": "がんじつ"
+      }
+    ]
+  },
+  {
+    "char": "入",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "い.り",
+      "い.る",
+      "い.れ",
+      "い.る",
+      "い.れる",
+      "はい.る"
+    ],
+    "on": [
+      "ジュ",
+      "ニュウ"
+    ],
+    "meaningsEn": [
+      "enter",
+      "insert"
+    ],
+    "examples": [
+      {
+        "word": "入国",
+        "reading": "にゅうこく"
+      },
+      {
+        "word": "入来",
+        "reading": "にゅうらい"
+      }
+    ]
+  },
+  {
+    "char": "年",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "とし"
+    ],
+    "on": [
+      "ネン"
+    ],
+    "meaningsEn": [
+      "counter for years",
+      "year"
+    ],
+    "examples": [
+      {
+        "word": "新年",
+        "reading": "しんねん"
+      },
+      {
+        "word": "年内",
+        "reading": "ねんない"
+      }
+    ]
+  },
+  {
+    "char": "白",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "しら",
+      "しろ",
+      "しろ.い"
+    ],
+    "on": [
+      "ハク",
+      "ビャク"
+    ],
+    "meaningsEn": [
+      "white"
+    ],
+    "examples": [
+      {
+        "word": "白水",
+        "reading": "しろみず"
+      },
+      {
+        "word": "白い",
+        "reading": "しろい"
+      }
+    ]
+  },
+  {
+    "char": "八",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "や",
+      "や.つ",
+      "やっ.つ",
+      "よう"
+    ],
+    "on": [
+      "ハチ",
+      "ハツ"
+    ],
+    "meaningsEn": [
+      "eight",
+      "eight radical (no. 12)"
+    ],
+    "examples": [
+      {
+        "word": "八本",
+        "reading": "はちほん"
+      },
+      {
+        "word": "二八",
+        "reading": "にはち"
+      }
+    ]
+  },
+  {
+    "char": "百",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "もも"
+    ],
+    "on": [
+      "ヒャク",
+      "ビャク"
+    ],
+    "meaningsEn": [
+      "hundred"
+    ],
+    "examples": [
+      {
+        "word": "百聞",
+        "reading": "ひゃくぶん"
+      },
+      {
+        "word": "何百",
+        "reading": "なんびゃく"
+      }
+    ]
+  },
+  {
+    "char": "文",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "あや",
+      "ふみ"
+    ],
+    "on": [
+      "ブン",
+      "モン"
+    ],
+    "meaningsEn": [
+      "art",
+      "decoration",
+      "figures",
+      "literary radical (no. 67)",
+      "literature",
+      "plan",
+      "sentence",
+      "style"
+    ],
+    "examples": [
+      {
+        "word": "天文",
+        "reading": "てんもん"
+      },
+      {
+        "word": "名文",
+        "reading": "めいぶん"
+      }
+    ]
+  },
+  {
+    "char": "木",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "き",
+      "こ"
+    ],
+    "on": [
+      "ボク",
+      "モク"
+    ],
+    "meaningsEn": [
+      "tree",
+      "wood"
+    ],
+    "examples": [
+      {
+        "word": "正木",
+        "reading": "マサキ"
+      },
+      {
+        "word": "木星",
+        "reading": "もくせい"
+      }
+    ]
+  },
+  {
+    "char": "本",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "もと"
+    ],
+    "on": [
+      "ホン"
+    ],
+    "meaningsEn": [
+      "book",
+      "counter for long cylindrical things",
+      "main",
+      "origin",
+      "present",
+      "real",
+      "true"
+    ],
+    "examples": [
+      {
+        "word": "日本",
+        "reading": "にほん"
+      },
+      {
+        "word": "八本",
+        "reading": "はちほん"
+      }
+    ]
+  },
+  {
+    "char": "名",
+    "grade": 1,
+    "strokeCount": 6,
+    "kun": [
+      "な",
+      "な"
+    ],
+    "on": [
+      "ミョウ",
+      "メイ"
+    ],
+    "meaningsEn": [
+      "distinguished",
+      "name",
+      "noted",
+      "reputation"
+    ],
+    "examples": [
+      {
+        "word": "書名",
+        "reading": "しょめい"
+      },
+      {
+        "word": "国名",
+        "reading": "こくめい"
+      }
+    ]
+  },
+  {
+    "char": "目",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "め",
+      "ま",
+      "め"
+    ],
+    "on": [
+      "ボク",
+      "モク"
+    ],
+    "meaningsEn": [
+      "care",
+      "class",
+      "experience",
+      "eye",
+      "favor",
+      "insight",
+      "look"
+    ],
+    "examples": [
+      {
+        "word": "回目",
+        "reading": "かいめ"
+      },
+      {
+        "word": "二目",
+        "reading": "ふため"
+      }
+    ]
+  },
+  {
+    "char": "立",
+    "grade": 1,
+    "strokeCount": 5,
+    "kun": [
+      "た.つ",
+      "た.て",
+      "た.てる",
+      "だ.て",
+      "だ.てる",
+      "た.ち",
+      "た.つ",
+      "た.て",
+      "た.てる",
+      "たて"
+    ],
+    "on": [
+      "リットル",
+      "リツ",
+      "リュウ"
+    ],
+    "meaningsEn": [
+      "erect",
+      "rise",
+      "set up",
+      "stand up"
+    ],
+    "examples": [
+      {
+        "word": "立春",
+        "reading": "りっしゅん"
+      },
+      {
+        "word": "立国",
+        "reading": "りっこく"
+      }
+    ]
+  },
+  {
+    "char": "力",
+    "grade": 1,
+    "strokeCount": 2,
+    "kun": [
+      "ちから"
+    ],
+    "on": [
+      "リイ",
+      "リキ",
+      "リョク"
+    ],
+    "meaningsEn": [
+      "bear up",
+      "exert",
+      "power",
+      "strain",
+      "strength",
+      "strong"
+    ],
+    "examples": [
+      {
+        "word": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "word": "国力",
+        "reading": "こくりょく"
+      }
+    ]
+  },
+  {
+    "char": "林",
+    "grade": 1,
+    "strokeCount": 8,
+    "kun": [
+      "はやし"
+    ],
+    "on": [
+      "リン"
+    ],
+    "meaningsEn": [
+      "forest",
+      "grove"
+    ],
+    "examples": [
+      {
+        "word": "林学",
+        "reading": "りんがく"
+      },
+      {
+        "word": "林野",
+        "reading": "りんや"
+      }
+    ]
+  },
+  {
+    "char": "六",
+    "grade": 1,
+    "strokeCount": 4,
+    "kun": [
+      "む",
+      "む.つ",
+      "むい",
+      "むっ.つ"
+    ],
+    "on": [
+      "リク",
+      "ロク"
+    ],
+    "meaningsEn": [
+      "six"
+    ],
+    "examples": [
+      {
+        "word": "六角",
+        "reading": "ろっかく"
+      },
+      {
+        "word": "一六",
+        "reading": "じゅうろく"
+      }
+    ]
+  },
+  {
+    "char": "引",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "ひ.く",
+      "ひ.ける"
+    ],
+    "on": [
+      "イン"
+    ],
+    "meaningsEn": [
+      "admit",
+      "install",
+      "jerk",
+      "pull",
+      "quote",
+      "refer to",
+      "tug"
+    ],
+    "examples": [
+      {
+        "word": "天引",
+        "reading": "てんびき"
+      },
+      {
+        "word": "字引",
+        "reading": "じびき"
+      }
+    ]
+  },
+  {
+    "char": "羽",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "は",
+      "はね",
+      "わ"
+    ],
+    "on": [
+      "ウ"
+    ],
+    "meaningsEn": [
+      "counter for birds, rabbits",
+      "feathers"
+    ],
+    "examples": [
+      {
+        "word": "合羽",
+        "reading": "カッパ"
+      },
+      {
+        "word": "白羽",
+        "reading": "しらは"
+      }
+    ]
+  },
+  {
+    "char": "雲",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "ぐも",
+      "くも"
+    ],
+    "on": [
+      "ウン"
+    ],
+    "meaningsEn": [
+      "cloud"
+    ],
+    "examples": [
+      {
+        "word": "雨雲",
+        "reading": "あまぐも"
+      },
+      {
+        "word": "雲海",
+        "reading": "うんかい"
+      }
+    ]
+  },
+  {
+    "char": "園",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [
+      "その"
+    ],
+    "on": [
+      "エン"
+    ],
+    "meaningsEn": [
+      "farm",
+      "garden",
+      "park",
+      "yard"
+    ],
+    "examples": [
+      {
+        "word": "公園",
+        "reading": "こうえん"
+      },
+      {
+        "word": "花園",
+        "reading": "はなぞの"
+      }
+    ]
+  },
+  {
+    "char": "遠",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [
+      "とお.い"
+    ],
+    "on": [
+      "エン",
+      "オン"
+    ],
+    "meaningsEn": [
+      "distant",
+      "far"
+    ],
+    "examples": [
+      {
+        "word": "遠心",
+        "reading": "えんしん"
+      },
+      {
+        "word": "遠来",
+        "reading": "えんらい"
+      }
+    ]
+  },
+  {
+    "char": "何",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "なに",
+      "なに",
+      "なん",
+      "なん"
+    ],
+    "on": [
+      "カ"
+    ],
+    "meaningsEn": [
+      "what"
+    ],
+    "examples": [
+      {
+        "word": "何回",
+        "reading": "なんかい"
+      },
+      {
+        "word": "何百",
+        "reading": "なんびゃく"
+      }
+    ]
+  },
+  {
+    "char": "科",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [],
+    "on": [
+      "カ"
+    ],
+    "meaningsEn": [
+      "course",
+      "department",
+      "section"
+    ],
+    "examples": [
+      {
+        "word": "工科",
+        "reading": "こうか"
+      },
+      {
+        "word": "科学",
+        "reading": "かがく"
+      }
+    ]
+  },
+  {
+    "char": "夏",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "なつ"
+    ],
+    "on": [
+      "カ",
+      "ガ",
+      "ゲ"
+    ],
+    "meaningsEn": [
+      "summer"
+    ],
+    "examples": [
+      {
+        "word": "夏草",
+        "reading": "なつくさ"
+      },
+      {
+        "word": "夏場",
+        "reading": "なつば"
+      }
+    ]
+  },
+  {
+    "char": "家",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "いえ",
+      "うち",
+      "や"
+    ],
+    "on": [
+      "カ",
+      "ケ"
+    ],
+    "meaningsEn": [
+      "expert",
+      "family",
+      "home",
+      "house",
+      "performer",
+      "professional"
+    ],
+    "examples": [
+      {
+        "word": "家父",
+        "reading": "かふ"
+      },
+      {
+        "word": "王家",
+        "reading": "おうけ"
+      }
+    ]
+  },
+  {
+    "char": "歌",
+    "grade": 2,
+    "strokeCount": 14,
+    "kun": [
+      "うた",
+      "うた.う"
+    ],
+    "on": [
+      "カ"
+    ],
+    "meaningsEn": [
+      "sing",
+      "song"
+    ],
+    "examples": [
+      {
+        "word": "地歌",
+        "reading": "じうた"
+      },
+      {
+        "word": "国歌",
+        "reading": "こっか"
+      }
+    ]
+  },
+  {
+    "char": "画",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "えが.く",
+      "かぎ.る",
+      "かく.する",
+      "はか.る",
+      "はかりごと"
+    ],
+    "on": [
+      "エ",
+      "カイ",
+      "カク",
+      "ガ"
+    ],
+    "meaningsEn": [
+      "brush-stroke",
+      "picture"
+    ],
+    "examples": [
+      {
+        "word": "線画",
+        "reading": "せんが"
+      },
+      {
+        "word": "書画",
+        "reading": "しょが"
+      }
+    ]
+  },
+  {
+    "char": "回",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "まわ.し",
+      "まわ.す",
+      "まわ.り",
+      "まわ.る",
+      "か.える",
+      "まわ.し",
+      "まわ.す",
+      "まわ.る",
+      "もとお.る"
+    ],
+    "on": [
+      "エ",
+      "カイ"
+    ],
+    "meaningsEn": [
+      "-times",
+      "counter for occurrences",
+      "game",
+      "revolve",
+      "round"
+    ],
+    "examples": [
+      {
+        "word": "回目",
+        "reading": "かいめ"
+      },
+      {
+        "word": "何回",
+        "reading": "なんかい"
+      }
+    ]
+  },
+  {
+    "char": "会",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "あ.う",
+      "あ.わせる",
+      "あつ.まる"
+    ],
+    "on": [
+      "エ",
+      "カイ"
+    ],
+    "meaningsEn": [
+      "association",
+      "interview",
+      "join",
+      "meet",
+      "meeting",
+      "party"
+    ],
+    "examples": [
+      {
+        "word": "市会",
+        "reading": "しかい"
+      },
+      {
+        "word": "公会",
+        "reading": "こうかい"
+      }
+    ]
+  },
+  {
+    "char": "海",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "うみ"
+    ],
+    "on": [
+      "カイ"
+    ],
+    "meaningsEn": [
+      "ocean",
+      "sea"
+    ],
+    "examples": [
+      {
+        "word": "黒海",
+        "reading": "こっかい"
+      },
+      {
+        "word": "上海",
+        "reading": "シャンハイ"
+      }
+    ]
+  },
+  {
+    "char": "絵",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [],
+    "on": [
+      "エ",
+      "カイ"
+    ],
+    "meaningsEn": [
+      "drawing",
+      "painting",
+      "picture",
+      "sketch"
+    ],
+    "examples": [
+      {
+        "word": "絵本",
+        "reading": "えほん"
+      },
+      {
+        "word": "絵図",
+        "reading": "えず"
+      }
+    ]
+  },
+  {
+    "char": "外",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "そと",
+      "と",
+      "はず.す",
+      "はず.れる",
+      "ほか"
+    ],
+    "on": [
+      "ガイ",
+      "ゲ"
+    ],
+    "meaningsEn": [
+      "outside"
+    ],
+    "examples": [
+      {
+        "word": "外用",
+        "reading": "がいよう"
+      },
+      {
+        "word": "外国",
+        "reading": "がいこく"
+      }
+    ]
+  },
+  {
+    "char": "角",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "かど",
+      "つの"
+    ],
+    "on": [
+      "カク"
+    ],
+    "meaningsEn": [
+      "angle",
+      "antlers",
+      "corner",
+      "horn",
+      "square"
+    ],
+    "examples": [
+      {
+        "word": "角地",
+        "reading": "かどち"
+      },
+      {
+        "word": "口角",
+        "reading": "こうかく"
+      }
+    ]
+  },
+  {
+    "char": "楽",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [
+      "この.む",
+      "たの.しい",
+      "たの.しむ"
+    ],
+    "on": [
+      "ガク",
+      "ゴウ",
+      "ラク"
+    ],
+    "meaningsEn": [
+      "comfort",
+      "ease",
+      "music"
+    ],
+    "examples": [
+      {
+        "word": "音楽",
+        "reading": "おんがく"
+      },
+      {
+        "word": "楽天",
+        "reading": "らくてん"
+      }
+    ]
+  },
+  {
+    "char": "活",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "い.かす",
+      "い.きる",
+      "い.ける"
+    ],
+    "on": [
+      "カツ"
+    ],
+    "meaningsEn": [
+      "being helped",
+      "lively",
+      "living",
+      "resuscitation"
+    ],
+    "examples": [
+      {
+        "word": "活魚",
+        "reading": "かつぎょ"
+      },
+      {
+        "word": "自活",
+        "reading": "じかつ"
+      }
+    ]
+  },
+  {
+    "char": "間",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "あい",
+      "あいだ",
+      "ま"
+    ],
+    "on": [
+      "カン",
+      "ケン"
+    ],
+    "meaningsEn": [
+      "interval",
+      "space"
+    ],
+    "examples": [
+      {
+        "word": "岩間",
+        "reading": "いわま"
+      },
+      {
+        "word": "山間",
+        "reading": "さんかん"
+      }
+    ]
+  },
+  {
+    "char": "丸",
+    "grade": 2,
+    "strokeCount": 3,
+    "kun": [
+      "まる",
+      "まる.い",
+      "まる.める"
+    ],
+    "on": [
+      "ガン"
+    ],
+    "meaningsEn": [
+      "-ship",
+      "curl up",
+      "explain away",
+      "full (month)",
+      "make round",
+      "perfection",
+      "pills",
+      "roll up",
+      "round",
+      "seduce"
+    ],
+    "examples": [
+      {
+        "word": "丸木",
+        "reading": "まるき"
+      },
+      {
+        "word": "丸本",
+        "reading": "まるほん"
+      }
+    ]
+  },
+  {
+    "char": "岩",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "いわ"
+    ],
+    "on": [
+      "ガン"
+    ],
+    "meaningsEn": [
+      "boulder",
+      "cliff",
+      "rock"
+    ],
+    "examples": [
+      {
+        "word": "岩間",
+        "reading": "いわま"
+      },
+      {
+        "word": "岩石",
+        "reading": "がんせき"
+      }
+    ]
+  },
+  {
+    "char": "顔",
+    "grade": 2,
+    "strokeCount": 18,
+    "kun": [
+      "かお"
+    ],
+    "on": [
+      "ガン"
+    ],
+    "meaningsEn": [
+      "expression",
+      "face"
+    ],
+    "examples": [
+      {
+        "word": "顔立",
+        "reading": "かおだち"
+      },
+      {
+        "word": "新顔",
+        "reading": "しんがお"
+      }
+    ]
+  },
+  {
+    "char": "汽",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [],
+    "on": [
+      "キ"
+    ],
+    "meaningsEn": [
+      "steam",
+      "vapor"
+    ],
+    "examples": [
+      {
+        "word": "汽船",
+        "reading": "きせん"
+      },
+      {
+        "word": "汽車",
+        "reading": "きしゃ"
+      }
+    ]
+  },
+  {
+    "char": "記",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "しる.す"
+    ],
+    "on": [
+      "キ"
+    ],
+    "meaningsEn": [
+      "account",
+      "narrative",
+      "scribe"
+    ],
+    "examples": [
+      {
+        "word": "下記",
+        "reading": "かき"
+      },
+      {
+        "word": "明記",
+        "reading": "めいき"
+      }
+    ]
+  },
+  {
+    "char": "帰",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "おく.る",
+      "かえ.す",
+      "かえ.る",
+      "とつ.ぐ"
+    ],
+    "on": [
+      "キ"
+    ],
+    "meaningsEn": [
+      "arrive at",
+      "homecoming",
+      "lead to",
+      "result in"
+    ],
+    "examples": [
+      {
+        "word": "帰り",
+        "reading": "かえり"
+      },
+      {
+        "word": "帰京",
+        "reading": "ききょう"
+      }
+    ]
+  },
+  {
+    "char": "弓",
+    "grade": 2,
+    "strokeCount": 3,
+    "kun": [
+      "ゆみ"
+    ],
+    "on": [
+      "キュウ"
+    ],
+    "meaningsEn": [
+      "bow",
+      "bow (archery, violin)"
+    ],
+    "examples": [
+      {
+        "word": "弓道",
+        "reading": "きゅうどう"
+      },
+      {
+        "word": "弓矢",
+        "reading": "ゆみや"
+      }
+    ]
+  },
+  {
+    "char": "牛",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "うし"
+    ],
+    "on": [
+      "ギュウ"
+    ],
+    "meaningsEn": [
+      "cow"
+    ],
+    "examples": [
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく"
+      },
+      {
+        "word": "肉牛",
+        "reading": "にくぎゅう"
+      }
+    ]
+  },
+  {
+    "char": "魚",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "ざかな",
+      "うお",
+      "さかな"
+    ],
+    "on": [
+      "ギョ"
+    ],
+    "meaningsEn": [
+      "fish"
+    ],
+    "examples": [
+      {
+        "word": "魚肉",
+        "reading": "ぎょにく"
+      },
+      {
+        "word": "金魚",
+        "reading": "きんぎょ"
+      }
+    ]
+  },
+  {
+    "char": "京",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "みやこ"
+    ],
+    "on": [
+      "キョウ",
+      "キン",
+      "ケイ"
+    ],
+    "meaningsEn": [
+      "10**16",
+      "capital"
+    ],
+    "examples": [
+      {
+        "word": "中京",
+        "reading": "ちゅうきょう"
+      },
+      {
+        "word": "東京",
+        "reading": "とうきょう"
+      }
+    ]
+  },
+  {
+    "char": "強",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "こわ.い",
+      "し.いる",
+      "つよ.い",
+      "つよ.まる",
+      "つよ.める"
+    ],
+    "on": [
+      "キョウ",
+      "ゴウ"
+    ],
+    "meaningsEn": [
+      "strong"
+    ],
+    "examples": [
+      {
+        "word": "強み",
+        "reading": "つよみ"
+      },
+      {
+        "word": "強大",
+        "reading": "きょうだい"
+      }
+    ]
+  },
+  {
+    "char": "教",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "おし.える",
+      "おそ.わる"
+    ],
+    "on": [
+      "キョウ"
+    ],
+    "meaningsEn": [
+      "doctrine",
+      "faith",
+      "teach"
+    ],
+    "examples": [
+      {
+        "word": "教学",
+        "reading": "きょうがく"
+      },
+      {
+        "word": "道教",
+        "reading": "どうきょう"
+      }
+    ]
+  },
+  {
+    "char": "近",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "ちか.い"
+    ],
+    "on": [
+      "キン",
+      "コン"
+    ],
+    "meaningsEn": [
+      "akin",
+      "early",
+      "near",
+      "tantamount"
+    ],
+    "examples": [
+      {
+        "word": "近東",
+        "reading": "きんとう"
+      },
+      {
+        "word": "近親",
+        "reading": "きんしん"
+      }
+    ]
+  },
+  {
+    "char": "兄",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "あに"
+    ],
+    "on": [
+      "キョウ",
+      "ケイ"
+    ],
+    "meaningsEn": [
+      "big brother",
+      "elder brother"
+    ],
+    "examples": [
+      {
+        "word": "兄姉",
+        "reading": "きょうだい"
+      },
+      {
+        "word": "長兄",
+        "reading": "ちょうけい"
+      }
+    ]
+  },
+  {
+    "char": "形",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "がた",
+      "かた",
+      "かたち",
+      "なり"
+    ],
+    "on": [
+      "ギョウ",
+      "ケイ"
+    ],
+    "meaningsEn": [
+      "form",
+      "shape",
+      "style"
+    ],
+    "examples": [
+      {
+        "word": "月形",
+        "reading": "つきがた"
+      },
+      {
+        "word": "線形",
+        "reading": "せんけい"
+      }
+    ]
+  },
+  {
+    "char": "計",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "はか.らう",
+      "はか.る"
+    ],
+    "on": [
+      "ケイ"
+    ],
+    "meaningsEn": [
+      "measure",
+      "plan",
+      "plot",
+      "scheme"
+    ],
+    "examples": [
+      {
+        "word": "日計",
+        "reading": "にっけい"
+      },
+      {
+        "word": "家計",
+        "reading": "かけい"
+      }
+    ]
+  },
+  {
+    "char": "元",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "もと"
+    ],
+    "on": [
+      "ガン",
+      "ゲン"
+    ],
+    "meaningsEn": [
+      "beginning",
+      "former time",
+      "origin"
+    ],
+    "examples": [
+      {
+        "word": "元日",
+        "reading": "がんじつ"
+      },
+      {
+        "word": "耳元",
+        "reading": "みみもと"
+      }
+    ]
+  },
+  {
+    "char": "言",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "い.う",
+      "こと"
+    ],
+    "on": [
+      "ゲン",
+      "ゴン"
+    ],
+    "meaningsEn": [
+      "say",
+      "word"
+    ],
+    "examples": [
+      {
+        "word": "言語",
+        "reading": "げんご"
+      },
+      {
+        "word": "前言",
+        "reading": "ぜんげん"
+      }
+    ]
+  },
+  {
+    "char": "原",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "はら"
+    ],
+    "on": [
+      "ゲン"
+    ],
+    "meaningsEn": [
+      "field",
+      "meadow",
+      "original",
+      "plain",
+      "prairie",
+      "primitive",
+      "tundra",
+      "wilderness"
+    ],
+    "examples": [
+      {
+        "word": "原子",
+        "reading": "げんし"
+      },
+      {
+        "word": "原文",
+        "reading": "げんぶん"
+      }
+    ]
+  },
+  {
+    "char": "戸",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "と"
+    ],
+    "on": [
+      "コ"
+    ],
+    "meaningsEn": [
+      "counter for houses",
+      "door",
+      "door radical (no. 63)"
+    ],
+    "examples": [
+      {
+        "word": "門戸",
+        "reading": "もんこ"
+      },
+      {
+        "word": "岩戸",
+        "reading": "いわと"
+      }
+    ]
+  },
+  {
+    "char": "古",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "ふる.す",
+      "ふる",
+      "ふる.い"
+    ],
+    "on": [
+      "コ"
+    ],
+    "meaningsEn": [
+      "old"
+    ],
+    "examples": [
+      {
+        "word": "太古",
+        "reading": "たいこ"
+      },
+      {
+        "word": "古寺",
+        "reading": "ふるでら"
+      }
+    ]
+  },
+  {
+    "char": "午",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "うま"
+    ],
+    "on": [
+      "ゴ"
+    ],
+    "meaningsEn": [
+      "11AM-1PM",
+      "noon",
+      "seventh sign of Chinese zodiac",
+      "sign of the horse"
+    ],
+    "examples": [
+      {
+        "word": "午後",
+        "reading": "ごご"
+      },
+      {
+        "word": "午前",
+        "reading": "ごぜん"
+      }
+    ]
+  },
+  {
+    "char": "後",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "あと",
+      "うし.ろ",
+      "うしろ",
+      "おく.れる",
+      "のち"
+    ],
+    "on": [
+      "コウ",
+      "ゴ"
+    ],
+    "meaningsEn": [
+      "back",
+      "behind",
+      "later"
+    ],
+    "examples": [
+      {
+        "word": "食後",
+        "reading": "しょくご"
+      },
+      {
+        "word": "雨後",
+        "reading": "うご"
+      }
+    ]
+  },
+  {
+    "char": "語",
+    "grade": 2,
+    "strokeCount": 14,
+    "kun": [
+      "かた.らう",
+      "かた.る"
+    ],
+    "on": [
+      "ゴ"
+    ],
+    "meaningsEn": [
+      "language",
+      "speech",
+      "word"
+    ],
+    "examples": [
+      {
+        "word": "言語",
+        "reading": "げんご"
+      },
+      {
+        "word": "語数",
+        "reading": "ごすう"
+      }
+    ]
+  },
+  {
+    "char": "工",
+    "grade": 2,
+    "strokeCount": 3,
+    "kun": [],
+    "on": [
+      "ク",
+      "グ",
+      "コウ"
+    ],
+    "meaningsEn": [
+      "construction",
+      "craft",
+      "katakana e radical (no. 48)"
+    ],
+    "examples": [
+      {
+        "word": "大工",
+        "reading": "だいく"
+      },
+      {
+        "word": "工学",
+        "reading": "こうがく"
+      }
+    ]
+  },
+  {
+    "char": "公",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "おおやけ"
+    ],
+    "on": [
+      "ク",
+      "コウ"
+    ],
+    "meaningsEn": [
+      "governmental",
+      "official",
+      "prince",
+      "public"
+    ],
+    "examples": [
+      {
+        "word": "公園",
+        "reading": "こうえん"
+      },
+      {
+        "word": "大公",
+        "reading": "たいこう"
+      }
+    ]
+  },
+  {
+    "char": "広",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "ひろ.い",
+      "ひろ.がる",
+      "ひろ.げる",
+      "ひろ.まる",
+      "ひろ.める"
+    ],
+    "on": [
+      "コウ"
+    ],
+    "meaningsEn": [
+      "broad",
+      "spacious",
+      "wide"
+    ],
+    "examples": [
+      {
+        "word": "広野",
+        "reading": "こうや"
+      },
+      {
+        "word": "広角",
+        "reading": "こうかく"
+      }
+    ]
+  },
+  {
+    "char": "交",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "か.う",
+      "か.わす",
+      "かわ.す",
+      "こもごも",
+      "ま.ざる",
+      "ま.じる",
+      "ま.ぜる",
+      "まじ.える",
+      "まじ.る",
+      "まじ.わる"
+    ],
+    "on": [
+      "コウ"
+    ],
+    "meaningsEn": [
+      "association",
+      "coming & going",
+      "mingle",
+      "mixing"
+    ],
+    "examples": [
+      {
+        "word": "国交",
+        "reading": "こっこう"
+      },
+      {
+        "word": "入交",
+        "reading": "いりまじり"
+      }
+    ]
+  },
+  {
+    "char": "光",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "ひか.る",
+      "ひかり"
+    ],
+    "on": [
+      "コウ"
+    ],
+    "meaningsEn": [
+      "light",
+      "ray"
+    ],
+    "examples": [
+      {
+        "word": "光年",
+        "reading": "こうねん"
+      },
+      {
+        "word": "光学",
+        "reading": "こうがく"
+      }
+    ]
+  },
+  {
+    "char": "考",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "かんが.え",
+      "かんが.える"
+    ],
+    "on": [
+      "コウ"
+    ],
+    "meaningsEn": [
+      "consider",
+      "think over"
+    ],
+    "examples": [
+      {
+        "word": "一考",
+        "reading": "いっこう"
+      },
+      {
+        "word": "思考",
+        "reading": "しこう"
+      }
+    ]
+  },
+  {
+    "char": "行",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "い.き",
+      "いき",
+      "ゆ.き",
+      "ゆき",
+      "い.く",
+      "おこ.なう",
+      "おこな.う",
+      "ゆ.く"
+    ],
+    "on": [
+      "アン",
+      "ギョウ",
+      "コウ"
+    ],
+    "meaningsEn": [
+      "act",
+      "bank",
+      "carry out",
+      "conduct",
+      "going",
+      "journey",
+      "line",
+      "row"
+    ],
+    "examples": [
+      {
+        "word": "言行",
+        "reading": "げんこう"
+      },
+      {
+        "word": "一行",
+        "reading": "いちぎょう"
+      }
+    ]
+  },
+  {
+    "char": "高",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "だか",
+      "たか",
+      "たか.い",
+      "たか.まる",
+      "たか.める"
+    ],
+    "on": [
+      "コウ"
+    ],
+    "meaningsEn": [
+      "expensive",
+      "high",
+      "tall"
+    ],
+    "examples": [
+      {
+        "word": "高空",
+        "reading": "こうくう"
+      },
+      {
+        "word": "高点",
+        "reading": "こうてん"
+      }
+    ]
+  },
+  {
+    "char": "黄",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "き",
+      "こ"
+    ],
+    "on": [
+      "オウ",
+      "コウ"
+    ],
+    "meaningsEn": [
+      "yellow"
+    ],
+    "examples": [
+      {
+        "word": "黄海",
+        "reading": "こうかい"
+      },
+      {
+        "word": "黄色",
+        "reading": "きいろ"
+      }
+    ]
+  },
+  {
+    "char": "合",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "あ.い",
+      "あ.う",
+      "あ.わせる",
+      "あい",
+      "あ.い",
+      "あ.う",
+      "あ.わす",
+      "あ.わせる",
+      "あい"
+    ],
+    "on": [
+      "カッ",
+      "ガッ",
+      "ゴウ"
+    ],
+    "meaningsEn": [
+      "0.1",
+      "fit",
+      "join",
+      "suit"
+    ],
+    "examples": [
+      {
+        "word": "知合",
+        "reading": "しりあい"
+      },
+      {
+        "word": "合金",
+        "reading": "ごうきん"
+      }
+    ]
+  },
+  {
+    "char": "谷",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "きわ.まる",
+      "たに"
+    ],
+    "on": [
+      "コク"
+    ],
+    "meaningsEn": [
+      "valley"
+    ],
+    "examples": [
+      {
+        "word": "谷川",
+        "reading": "たにがわ"
+      },
+      {
+        "word": "谷地",
+        "reading": "やち"
+      }
+    ]
+  },
+  {
+    "char": "国",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "くに"
+    ],
+    "on": [
+      "コク"
+    ],
+    "meaningsEn": [
+      "country"
+    ],
+    "examples": [
+      {
+        "word": "四国",
+        "reading": "しこく"
+      },
+      {
+        "word": "国電",
+        "reading": "こくでん"
+      }
+    ]
+  },
+  {
+    "char": "黒",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "くろ",
+      "くろ.い",
+      "くろ.ずむ"
+    ],
+    "on": [
+      "コク"
+    ],
+    "meaningsEn": [
+      "black"
+    ],
+    "examples": [
+      {
+        "word": "黒海",
+        "reading": "こっかい"
+      },
+      {
+        "word": "黒色",
+        "reading": "くろいろ"
+      }
+    ]
+  },
+  {
+    "char": "今",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "いま"
+    ],
+    "on": [
+      "キン",
+      "コン"
+    ],
+    "meaningsEn": [
+      "now"
+    ],
+    "examples": [
+      {
+        "word": "今月",
+        "reading": "こんげつ"
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ"
+      }
+    ]
+  },
+  {
+    "char": "才",
+    "grade": 2,
+    "strokeCount": 3,
+    "kun": [],
+    "on": [
+      "サイ"
+    ],
+    "meaningsEn": [
+      "cubic shaku",
+      "genius",
+      "years old"
+    ],
+    "examples": [
+      {
+        "word": "多才",
+        "reading": "たさい"
+      },
+      {
+        "word": "才気",
+        "reading": "さいき"
+      }
+    ]
+  },
+  {
+    "char": "細",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "こま.か",
+      "こま.かい",
+      "ほそ.い",
+      "ほそ.る"
+    ],
+    "on": [
+      "サイ"
+    ],
+    "meaningsEn": [
+      "dainty",
+      "detailed",
+      "get thin",
+      "narrow",
+      "precise",
+      "slender",
+      "taper"
+    ],
+    "examples": [
+      {
+        "word": "細分",
+        "reading": "さいぶん"
+      },
+      {
+        "word": "細雪",
+        "reading": "ささめゆき"
+      }
+    ]
+  },
+  {
+    "char": "作",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "づく.り",
+      "つく.り",
+      "つく.る"
+    ],
+    "on": [
+      "サ",
+      "サク"
+    ],
+    "meaningsEn": [
+      "build",
+      "make",
+      "prepare",
+      "production"
+    ],
+    "examples": [
+      {
+        "word": "名作",
+        "reading": "めいさく"
+      },
+      {
+        "word": "原作",
+        "reading": "げんさく"
+      }
+    ]
+  },
+  {
+    "char": "算",
+    "grade": 2,
+    "strokeCount": 14,
+    "kun": [
+      "そろ"
+    ],
+    "on": [
+      "サン"
+    ],
+    "meaningsEn": [
+      "abacus",
+      "calculate",
+      "divining",
+      "number",
+      "probability"
+    ],
+    "examples": [
+      {
+        "word": "電算",
+        "reading": "でんそろ"
+      },
+      {
+        "word": "引算",
+        "reading": "ひきざん"
+      }
+    ]
+  },
+  {
+    "char": "止",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "さ.し",
+      "さ.す",
+      "と.める",
+      "ど.まり",
+      "ど.め",
+      "や.む",
+      "と.まる",
+      "と.める",
+      "とど.まる",
+      "とど.め",
+      "とど.める",
+      "や.む",
+      "や.める",
+      "よ.す"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "halt",
+      "stop"
+    ],
+    "examples": [
+      {
+        "word": "止む",
+        "reading": "やむ"
+      },
+      {
+        "word": "止金",
+        "reading": "とめがね"
+      }
+    ]
+  },
+  {
+    "char": "市",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "いち"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "city",
+      "market",
+      "town"
+    ],
+    "examples": [
+      {
+        "word": "市会",
+        "reading": "しかい"
+      },
+      {
+        "word": "市長",
+        "reading": "しちょう"
+      }
+    ]
+  },
+  {
+    "char": "矢",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "や"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "arrow",
+      "dart"
+    ],
+    "examples": [
+      {
+        "word": "一矢",
+        "reading": "いっし"
+      },
+      {
+        "word": "弓矢",
+        "reading": "ゆみや"
+      }
+    ]
+  },
+  {
+    "char": "姉",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "あね",
+      "はは"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "elder sister"
+    ],
+    "examples": [
+      {
+        "word": "兄姉",
+        "reading": "きょうだい"
+      },
+      {
+        "word": "姉妹",
+        "reading": "しまい"
+      }
+    ]
+  },
+  {
+    "char": "思",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "おぼ.す",
+      "おも.う",
+      "おもえら.く"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "think"
+    ],
+    "examples": [
+      {
+        "word": "思出",
+        "reading": "おもいで"
+      },
+      {
+        "word": "思考",
+        "reading": "しこう"
+      }
+    ]
+  },
+  {
+    "char": "紙",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "かみ"
+    ],
+    "on": [
+      "シ"
+    ],
+    "meaningsEn": [
+      "paper"
+    ],
+    "examples": [
+      {
+        "word": "半紙",
+        "reading": "はんし"
+      },
+      {
+        "word": "色紙",
+        "reading": "しきし"
+      }
+    ]
+  },
+  {
+    "char": "寺",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "てら"
+    ],
+    "on": [
+      "ジ"
+    ],
+    "meaningsEn": [
+      "Buddhist temple"
+    ],
+    "examples": [
+      {
+        "word": "山寺",
+        "reading": "やまでら"
+      },
+      {
+        "word": "古寺",
+        "reading": "ふるでら"
+      }
+    ]
+  },
+  {
+    "char": "自",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "おの.ずから",
+      "おの.ずと",
+      "みずか.ら"
+    ],
+    "on": [
+      "シ",
+      "ジ"
+    ],
+    "meaningsEn": [
+      "oneself"
+    ],
+    "examples": [
+      {
+        "word": "自国",
+        "reading": "じこく"
+      },
+      {
+        "word": "自室",
+        "reading": "じしつ"
+      }
+    ]
+  },
+  {
+    "char": "時",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "どき",
+      "とき"
+    ],
+    "on": [
+      "ジ"
+    ],
+    "meaningsEn": [
+      "hour",
+      "time"
+    ],
+    "examples": [
+      {
+        "word": "日時",
+        "reading": "にちじ"
+      },
+      {
+        "word": "四時",
+        "reading": "よじ"
+      }
+    ]
+  },
+  {
+    "char": "室",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "むろ"
+    ],
+    "on": [
+      "シツ"
+    ],
+    "meaningsEn": [
+      "apartment",
+      "cellar",
+      "chamber",
+      "greenhouse",
+      "room"
+    ],
+    "examples": [
+      {
+        "word": "室町",
+        "reading": "むろまち"
+      },
+      {
+        "word": "一室",
+        "reading": "いっしつ"
+      }
+    ]
+  },
+  {
+    "char": "社",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "やしろ"
+    ],
+    "on": [
+      "シャ"
+    ],
+    "meaningsEn": [
+      "association",
+      "company",
+      "firm",
+      "office",
+      "shrine"
+    ],
+    "examples": [
+      {
+        "word": "社用",
+        "reading": "しゃよう"
+      },
+      {
+        "word": "社外",
+        "reading": "しゃがい"
+      }
+    ]
+  },
+  {
+    "char": "弱",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "よわ.い",
+      "よわ.まる",
+      "よわ.める",
+      "よわ.る"
+    ],
+    "on": [
+      "ジャク"
+    ],
+    "meaningsEn": [
+      "frail",
+      "weak"
+    ],
+    "examples": [
+      {
+        "word": "弱体",
+        "reading": "じゃくたい"
+      },
+      {
+        "word": "弱年",
+        "reading": "じゃくねん"
+      }
+    ]
+  },
+  {
+    "char": "首",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "くび"
+    ],
+    "on": [
+      "シュ"
+    ],
+    "meaningsEn": [
+      "counter for songs and poems",
+      "neck"
+    ],
+    "examples": [
+      {
+        "word": "足首",
+        "reading": "あしくび"
+      },
+      {
+        "word": "手首",
+        "reading": "てくび"
+      }
+    ]
+  },
+  {
+    "char": "秋",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "あき",
+      "とき"
+    ],
+    "on": [
+      "シュウ"
+    ],
+    "meaningsEn": [
+      "autumn"
+    ],
+    "examples": [
+      {
+        "word": "秋晴",
+        "reading": "あきばれ"
+      },
+      {
+        "word": "秋風",
+        "reading": "あきかぜ"
+      }
+    ]
+  },
+  {
+    "char": "週",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [],
+    "on": [
+      "シュウ"
+    ],
+    "meaningsEn": [
+      "week"
+    ],
+    "examples": [
+      {
+        "word": "毎週",
+        "reading": "まいしゅう"
+      },
+      {
+        "word": "来週",
+        "reading": "らいしゅう"
+      }
+    ]
+  },
+  {
+    "char": "春",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "はる"
+    ],
+    "on": [
+      "シュン"
+    ],
+    "meaningsEn": [
+      "spring (season)",
+      "springtime"
+    ],
+    "examples": [
+      {
+        "word": "新春",
+        "reading": "しんしゅん"
+      },
+      {
+        "word": "春先",
+        "reading": "はるさき"
+      }
+    ]
+  },
+  {
+    "char": "書",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "が.き",
+      "がき",
+      "か.く"
+    ],
+    "on": [
+      "ショ"
+    ],
+    "meaningsEn": [
+      "write"
+    ],
+    "examples": [
+      {
+        "word": "書名",
+        "reading": "しょめい"
+      },
+      {
+        "word": "図書",
+        "reading": "としょ"
+      }
+    ]
+  },
+  {
+    "char": "少",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "すく.ない",
+      "すこ.し"
+    ],
+    "on": [
+      "ショウ"
+    ],
+    "meaningsEn": [
+      "few",
+      "little"
+    ],
+    "examples": [
+      {
+        "word": "少少",
+        "reading": "しょうしょう"
+      },
+      {
+        "word": "弱少",
+        "reading": "じゃくしょう"
+      }
+    ]
+  },
+  {
+    "char": "場",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "ば"
+    ],
+    "on": [
+      "ジョウ",
+      "チョウ"
+    ],
+    "meaningsEn": [
+      "location",
+      "place"
+    ],
+    "examples": [
+      {
+        "word": "来場",
+        "reading": "らいじょう"
+      },
+      {
+        "word": "場数",
+        "reading": "ばかず"
+      }
+    ]
+  },
+  {
+    "char": "色",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "いろ"
+    ],
+    "on": [
+      "シキ",
+      "ショク"
+    ],
+    "meaningsEn": [
+      "color"
+    ],
+    "examples": [
+      {
+        "word": "黒色",
+        "reading": "くろいろ"
+      },
+      {
+        "word": "青色",
+        "reading": "あおいろ"
+      }
+    ]
+  },
+  {
+    "char": "食",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "く.う",
+      "く.らう",
+      "た.べる",
+      "は.む"
+    ],
+    "on": [
+      "ショク",
+      "ジキ"
+    ],
+    "meaningsEn": [
+      "eat",
+      "food"
+    ],
+    "examples": [
+      {
+        "word": "食後",
+        "reading": "しょくご"
+      },
+      {
+        "word": "食前",
+        "reading": "しょくぜん"
+      }
+    ]
+  },
+  {
+    "char": "心",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "ごころ",
+      "こころ"
+    ],
+    "on": [
+      "シン"
+    ],
+    "meaningsEn": [
+      "heart",
+      "heart radical (no. 61)",
+      "mind",
+      "spirit"
+    ],
+    "examples": [
+      {
+        "word": "遠心",
+        "reading": "えんしん"
+      },
+      {
+        "word": "心室",
+        "reading": "しんしつ"
+      }
+    ]
+  },
+  {
+    "char": "新",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [
+      "あたら.しい",
+      "あら",
+      "あら.た",
+      "にい"
+    ],
+    "on": [
+      "シン"
+    ],
+    "meaningsEn": [
+      "new"
+    ],
+    "examples": [
+      {
+        "word": "新春",
+        "reading": "しんしゅん"
+      },
+      {
+        "word": "新年",
+        "reading": "しんねん"
+      }
+    ]
+  },
+  {
+    "char": "親",
+    "grade": 2,
+    "strokeCount": 16,
+    "kun": [
+      "おや",
+      "おや",
+      "した.しい",
+      "した.しむ"
+    ],
+    "on": [
+      "シン"
+    ],
+    "meaningsEn": [
+      "dealer (cards)",
+      "familiarity",
+      "intimacy",
+      "parent",
+      "relative"
+    ],
+    "examples": [
+      {
+        "word": "父親",
+        "reading": "ちちおや"
+      },
+      {
+        "word": "母親",
+        "reading": "ははおや"
+      }
+    ]
+  },
+  {
+    "char": "図",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "え",
+      "はか.る"
+    ],
+    "on": [
+      "ズ",
+      "ト"
+    ],
+    "meaningsEn": [
+      "audacious",
+      "drawing",
+      "extraordinary",
+      "map",
+      "plan"
+    ],
+    "examples": [
+      {
+        "word": "図書",
+        "reading": "としょ"
+      },
+      {
+        "word": "海図",
+        "reading": "かいず"
+      }
+    ]
+  },
+  {
+    "char": "数",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [
+      "かず",
+      "かぞ.える",
+      "しばしば",
+      "せ.める",
+      "わずらわ.しい"
+    ],
+    "on": [
+      "サク",
+      "シュ",
+      "ス",
+      "スウ",
+      "ソク"
+    ],
+    "meaningsEn": [
+      "fate",
+      "figures",
+      "law",
+      "number",
+      "strength"
+    ],
+    "examples": [
+      {
+        "word": "場数",
+        "reading": "ばかず"
+      },
+      {
+        "word": "数日",
+        "reading": "すうじつ"
+      }
+    ]
+  },
+  {
+    "char": "西",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "にし"
+    ],
+    "on": [
+      "サイ",
+      "ス",
+      "セイ"
+    ],
+    "meaningsEn": [
+      "Spain",
+      "west"
+    ],
+    "examples": [
+      {
+        "word": "西北",
+        "reading": "せいほく"
+      },
+      {
+        "word": "北西",
+        "reading": "ほくせい"
+      }
+    ]
+  },
+  {
+    "char": "声",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "こえ",
+      "こわ"
+    ],
+    "on": [
+      "ショウ",
+      "セイ"
+    ],
+    "meaningsEn": [
+      "voice"
+    ],
+    "examples": [
+      {
+        "word": "女声",
+        "reading": "じょせい"
+      },
+      {
+        "word": "声高",
+        "reading": "こわだか"
+      }
+    ]
+  },
+  {
+    "char": "星",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "ぼし",
+      "ほし"
+    ],
+    "on": [
+      "ショウ",
+      "セイ"
+    ],
+    "meaningsEn": [
+      "dot",
+      "mark",
+      "spot",
+      "star"
+    ],
+    "examples": [
+      {
+        "word": "木星",
+        "reading": "もくせい"
+      },
+      {
+        "word": "火星",
+        "reading": "かせい"
+      }
+    ]
+  },
+  {
+    "char": "晴",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "ば.れ",
+      "は.らす",
+      "は.れ",
+      "は.れ",
+      "は.れる"
+    ],
+    "on": [
+      "セイ"
+    ],
+    "meaningsEn": [
+      "clear up"
+    ],
+    "examples": [
+      {
+        "word": "秋晴",
+        "reading": "あきばれ"
+      },
+      {
+        "word": "晴天",
+        "reading": "せいてん"
+      }
+    ]
+  },
+  {
+    "char": "切",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "き.り",
+      "き.る",
+      "き.れ",
+      "き.れる",
+      "ぎ.り",
+      "ぎ.れ",
+      "き.り",
+      "き.る",
+      "き.れ",
+      "き.れる"
+    ],
+    "on": [
+      "サイ",
+      "セツ"
+    ],
+    "meaningsEn": [
+      "be sharp",
+      "cut",
+      "cutoff"
+    ],
+    "examples": [
+      {
+        "word": "切花",
+        "reading": "きりばな"
+      },
+      {
+        "word": "売切",
+        "reading": "うりきれ"
+      }
+    ]
+  },
+  {
+    "char": "雪",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "ゆき"
+    ],
+    "on": [
+      "セツ"
+    ],
+    "meaningsEn": [
+      "snow"
+    ],
+    "examples": [
+      {
+        "word": "雪中",
+        "reading": "せっちゅう"
+      },
+      {
+        "word": "小雪",
+        "reading": "こゆき"
+      }
+    ]
+  },
+  {
+    "char": "船",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "ふな",
+      "ふね"
+    ],
+    "on": [
+      "セン"
+    ],
+    "meaningsEn": [
+      "boat",
+      "ship"
+    ],
+    "examples": [
+      {
+        "word": "船体",
+        "reading": "せんたい"
+      },
+      {
+        "word": "大船",
+        "reading": "おおぶね"
+      }
+    ]
+  },
+  {
+    "char": "線",
+    "grade": 2,
+    "strokeCount": 15,
+    "kun": [
+      "すじ"
+    ],
+    "on": [
+      "セン"
+    ],
+    "meaningsEn": [
+      "line",
+      "track"
+    ],
+    "examples": [
+      {
+        "word": "一線",
+        "reading": "いっせん"
+      },
+      {
+        "word": "線画",
+        "reading": "せんが"
+      }
+    ]
+  },
+  {
+    "char": "前",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "まえ",
+      "まえ"
+    ],
+    "on": [
+      "ゼン"
+    ],
+    "meaningsEn": [
+      "before",
+      "in front"
+    ],
+    "examples": [
+      {
+        "word": "食前",
+        "reading": "しょくぜん"
+      },
+      {
+        "word": "前半",
+        "reading": "ぜんはん"
+      }
+    ]
+  },
+  {
+    "char": "組",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "ぐみ",
+      "く.む",
+      "くみ"
+    ],
+    "on": [
+      "ソ"
+    ],
+    "meaningsEn": [
+      "assemble",
+      "association",
+      "braid",
+      "construct",
+      "cooperate",
+      "grapple",
+      "plait",
+      "unite"
+    ],
+    "examples": [
+      {
+        "word": "石組",
+        "reading": "いしぐみ"
+      },
+      {
+        "word": "組長",
+        "reading": "くみちょう"
+      }
+    ]
+  },
+  {
+    "char": "走",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "はし.る"
+    ],
+    "on": [
+      "ソウ"
+    ],
+    "meaningsEn": [
+      "run"
+    ],
+    "examples": [
+      {
+        "word": "出走",
+        "reading": "しゅっそう"
+      },
+      {
+        "word": "走力",
+        "reading": "そうりょく"
+      }
+    ]
+  },
+  {
+    "char": "多",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "おお.い",
+      "まさ.に",
+      "まさ.る"
+    ],
+    "on": [
+      "タ"
+    ],
+    "meaningsEn": [
+      "frequent",
+      "many",
+      "much"
+    ],
+    "examples": [
+      {
+        "word": "多雨",
+        "reading": "たう"
+      },
+      {
+        "word": "多年",
+        "reading": "たねん"
+      }
+    ]
+  },
+  {
+    "char": "太",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "ふと.い",
+      "ふと.る"
+    ],
+    "on": [
+      "タ",
+      "タイ"
+    ],
+    "meaningsEn": [
+      "big around",
+      "plump",
+      "thick"
+    ],
+    "examples": [
+      {
+        "word": "太古",
+        "reading": "たいこ"
+      },
+      {
+        "word": "太山",
+        "reading": "たいざん"
+      }
+    ]
+  },
+  {
+    "char": "体",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "かたち",
+      "からだ"
+    ],
+    "on": [
+      "タイ",
+      "テイ"
+    ],
+    "meaningsEn": [
+      "body",
+      "counter for images",
+      "object",
+      "reality",
+      "substance"
+    ],
+    "examples": [
+      {
+        "word": "船体",
+        "reading": "せんたい"
+      },
+      {
+        "word": "人体",
+        "reading": "じんたい"
+      }
+    ]
+  },
+  {
+    "char": "台",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "うてな",
+      "つかさ",
+      "われ"
+    ],
+    "on": [
+      "タイ",
+      "ダイ"
+    ],
+    "meaningsEn": [
+      "a stand",
+      "counter for machines and vehicles",
+      "pedestal"
+    ],
+    "examples": [
+      {
+        "word": "天台",
+        "reading": "てんだい"
+      },
+      {
+        "word": "車台",
+        "reading": "しゃだい"
+      }
+    ]
+  },
+  {
+    "char": "地",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [],
+    "on": [
+      "ジ",
+      "チ"
+    ],
+    "meaningsEn": [
+      "earth",
+      "ground"
+    ],
+    "examples": [
+      {
+        "word": "地歌",
+        "reading": "じうた"
+      },
+      {
+        "word": "角地",
+        "reading": "かどち"
+      }
+    ]
+  },
+  {
+    "char": "池",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "いけ"
+    ],
+    "on": [
+      "チ"
+    ],
+    "meaningsEn": [
+      "cistern",
+      "pond",
+      "pool",
+      "reservoir"
+    ],
+    "examples": [
+      {
+        "word": "電池",
+        "reading": "でんち"
+      }
+    ]
+  },
+  {
+    "char": "知",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "し.らせる",
+      "し.る"
+    ],
+    "on": [
+      "チ"
+    ],
+    "meaningsEn": [
+      "know",
+      "wisdom"
+    ],
+    "examples": [
+      {
+        "word": "知合",
+        "reading": "しりあい"
+      },
+      {
+        "word": "知名",
+        "reading": "ちめい"
+      }
+    ]
+  },
+  {
+    "char": "茶",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [],
+    "on": [
+      "サ",
+      "チャ"
+    ],
+    "meaningsEn": [
+      "tea"
+    ],
+    "examples": [
+      {
+        "word": "麦茶",
+        "reading": "むぎちゃ"
+      },
+      {
+        "word": "番茶",
+        "reading": "ばんちゃ"
+      }
+    ]
+  },
+  {
+    "char": "昼",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "ひる"
+    ],
+    "on": [
+      "チュウ"
+    ],
+    "meaningsEn": [
+      "daytime",
+      "noon"
+    ],
+    "examples": [
+      {
+        "word": "昼夜",
+        "reading": "ちゅうや"
+      },
+      {
+        "word": "白昼",
+        "reading": "はくちゅう"
+      }
+    ]
+  },
+  {
+    "char": "長",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "おさ",
+      "なが.い"
+    ],
+    "on": [
+      "チョウ"
+    ],
+    "meaningsEn": [
+      "leader",
+      "long",
+      "senior",
+      "superior"
+    ],
+    "examples": [
+      {
+        "word": "長兄",
+        "reading": "ちょうけい"
+      },
+      {
+        "word": "生長",
+        "reading": "せいちょう"
+      }
+    ]
+  },
+  {
+    "char": "鳥",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "とり"
+    ],
+    "on": [
+      "チョウ"
+    ],
+    "meaningsEn": [
+      "bird",
+      "chicken"
+    ],
+    "examples": [
+      {
+        "word": "黒鳥",
+        "reading": "こくちょう"
+      },
+      {
+        "word": "花鳥",
+        "reading": "かちょう"
+      }
+    ]
+  },
+  {
+    "char": "朝",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "あさ"
+    ],
+    "on": [
+      "チョウ"
+    ],
+    "meaningsEn": [
+      "(North) Korea",
+      "dynasty",
+      "epoch",
+      "morning",
+      "period",
+      "regime"
+    ],
+    "examples": [
+      {
+        "word": "朝食",
+        "reading": "ちょうしょく"
+      },
+      {
+        "word": "王朝",
+        "reading": "おうちょう"
+      }
+    ]
+  },
+  {
+    "char": "直",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "なお.す",
+      "す.ぐ",
+      "ただ.ちに",
+      "なお.き",
+      "なお.す",
+      "なお.る"
+    ],
+    "on": [
+      "ジカ",
+      "ジキ",
+      "チョク"
+    ],
+    "meaningsEn": [
+      "fix",
+      "frankness",
+      "honesty",
+      "repair",
+      "straightaway"
+    ],
+    "examples": [
+      {
+        "word": "直後",
+        "reading": "ちょくご"
+      },
+      {
+        "word": "直線",
+        "reading": "ちょくせん"
+      }
+    ]
+  },
+  {
+    "char": "通",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "とお.り",
+      "どお.し",
+      "どお.り",
+      "かよ.う",
+      "とお.し",
+      "とお.す",
+      "とお.り",
+      "とお.る"
+    ],
+    "on": [
+      "ツ",
+      "ツウ"
+    ],
+    "meaningsEn": [
+      "avenue",
+      "commute",
+      "counter for letters, notes, documents, etc.",
+      "pass through",
+      "traffic"
+    ],
+    "examples": [
+      {
+        "word": "通年",
+        "reading": "つうねん"
+      },
+      {
+        "word": "通夜",
+        "reading": "つや"
+      }
+    ]
+  },
+  {
+    "char": "弟",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "おとうと"
+    ],
+    "on": [
+      "ダイ",
+      "テイ",
+      "デ"
+    ],
+    "meaningsEn": [
+      "faithful service to elders",
+      "younger brother"
+    ],
+    "examples": [
+      {
+        "word": "弟妹",
+        "reading": "ていまい"
+      },
+      {
+        "word": "弟子",
+        "reading": "でし"
+      }
+    ]
+  },
+  {
+    "char": "店",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "たな",
+      "みせ"
+    ],
+    "on": [
+      "テン"
+    ],
+    "meaningsEn": [
+      "shop",
+      "store"
+    ],
+    "examples": [
+      {
+        "word": "来店",
+        "reading": "らいてん"
+      },
+      {
+        "word": "大店",
+        "reading": "おおだな"
+      }
+    ]
+  },
+  {
+    "char": "点",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "さ.す",
+      "た.てる",
+      "つ.く",
+      "つ.ける",
+      "とぼ.す",
+      "とも.す",
+      "ぼち"
+    ],
+    "on": [
+      "テン"
+    ],
+    "meaningsEn": [
+      "decimal point",
+      "mark",
+      "point",
+      "speck",
+      "spot"
+    ],
+    "examples": [
+      {
+        "word": "点字",
+        "reading": "てんじ"
+      },
+      {
+        "word": "高点",
+        "reading": "こうてん"
+      }
+    ]
+  },
+  {
+    "char": "電",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [],
+    "on": [
+      "デン"
+    ],
+    "meaningsEn": [
+      "electricity"
+    ],
+    "examples": [
+      {
+        "word": "国電",
+        "reading": "こくでん"
+      },
+      {
+        "word": "電力",
+        "reading": "でんりょく"
+      }
+    ]
+  },
+  {
+    "char": "刀",
+    "grade": 2,
+    "strokeCount": 2,
+    "kun": [
+      "かたな",
+      "そり"
+    ],
+    "on": [
+      "トウ"
+    ],
+    "meaningsEn": [
+      "knife",
+      "saber",
+      "sword"
+    ],
+    "examples": [
+      {
+        "word": "木刀",
+        "reading": "ぼくとう"
+      },
+      {
+        "word": "竹刀",
+        "reading": "しない"
+      }
+    ]
+  },
+  {
+    "char": "冬",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "ふゆ"
+    ],
+    "on": [
+      "トウ"
+    ],
+    "meaningsEn": [
+      "winter"
+    ],
+    "examples": [
+      {
+        "word": "冬鳥",
+        "reading": "ふゆどり"
+      },
+      {
+        "word": "冬場",
+        "reading": "ふゆば"
+      }
+    ]
+  },
+  {
+    "char": "当",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "あ.たり",
+      "あ.たる",
+      "あ.て",
+      "あ.てる",
+      "まさ.に",
+      "まさ.にべし"
+    ],
+    "on": [
+      "トウ"
+    ],
+    "meaningsEn": [
+      "appropriate",
+      "himself",
+      "hit",
+      "right"
+    ],
+    "examples": [
+      {
+        "word": "当の",
+        "reading": "とうの"
+      },
+      {
+        "word": "当店",
+        "reading": "とうてん"
+      }
+    ]
+  },
+  {
+    "char": "東",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "ひがし"
+    ],
+    "on": [
+      "トウ"
+    ],
+    "meaningsEn": [
+      "east"
+    ],
+    "examples": [
+      {
+        "word": "中東",
+        "reading": "ちゅうとう"
+      },
+      {
+        "word": "近東",
+        "reading": "きんとう"
+      }
+    ]
+  },
+  {
+    "char": "答",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "こた.え",
+      "こた.える"
+    ],
+    "on": [
+      "トウ"
+    ],
+    "meaningsEn": [
+      "answer",
+      "solution"
+    ],
+    "examples": [
+      {
+        "word": "正答",
+        "reading": "せいとう"
+      },
+      {
+        "word": "回答",
+        "reading": "かいとう"
+      }
+    ]
+  },
+  {
+    "char": "頭",
+    "grade": 2,
+    "strokeCount": 16,
+    "kun": [
+      "がしら",
+      "あたま",
+      "かしら",
+      "かぶり"
+    ],
+    "on": [
+      "ズ",
+      "ト",
+      "トウ"
+    ],
+    "meaningsEn": [
+      "counter for large animals",
+      "head"
+    ],
+    "examples": [
+      {
+        "word": "番頭",
+        "reading": "ばんとう"
+      },
+      {
+        "word": "馬頭",
+        "reading": "めず"
+      }
+    ]
+  },
+  {
+    "char": "同",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "おな.じ"
+    ],
+    "on": [
+      "ドウ"
+    ],
+    "meaningsEn": [
+      "agree",
+      "equal",
+      "same"
+    ],
+    "examples": [
+      {
+        "word": "同門",
+        "reading": "どうもん"
+      },
+      {
+        "word": "同市",
+        "reading": "どうし"
+      }
+    ]
+  },
+  {
+    "char": "道",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "いう",
+      "みち"
+    ],
+    "on": [
+      "トウ",
+      "ドウ"
+    ],
+    "meaningsEn": [
+      "course",
+      "district",
+      "journey",
+      "moral",
+      "road-way",
+      "street",
+      "teachings"
+    ],
+    "examples": [
+      {
+        "word": "書道",
+        "reading": "しょどう"
+      },
+      {
+        "word": "赤道",
+        "reading": "せきどう"
+      }
+    ]
+  },
+  {
+    "char": "読",
+    "grade": 2,
+    "strokeCount": 14,
+    "kun": [
+      "よ.み",
+      "よ.む"
+    ],
+    "on": [
+      "トウ",
+      "トク",
+      "ドク"
+    ],
+    "meaningsEn": [
+      "read"
+    ],
+    "examples": [
+      {
+        "word": "読書",
+        "reading": "どくしょ"
+      },
+      {
+        "word": "一読",
+        "reading": "いちどく"
+      }
+    ]
+  },
+  {
+    "char": "内",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "うち"
+    ],
+    "on": [
+      "ダイ",
+      "ナイ"
+    ],
+    "meaningsEn": [
+      "among",
+      "between",
+      "home",
+      "house",
+      "inside",
+      "within"
+    ],
+    "examples": [
+      {
+        "word": "年内",
+        "reading": "ねんない"
+      },
+      {
+        "word": "月内",
+        "reading": "げつない"
+      }
+    ]
+  },
+  {
+    "char": "南",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "みなみ"
+    ],
+    "on": [
+      "ナ",
+      "ナン"
+    ],
+    "meaningsEn": [
+      "south"
+    ],
+    "examples": [
+      {
+        "word": "南米",
+        "reading": "なんべい"
+      },
+      {
+        "word": "南下",
+        "reading": "なんか"
+      }
+    ]
+  },
+  {
+    "char": "肉",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "しし"
+    ],
+    "on": [
+      "ニク"
+    ],
+    "meaningsEn": [
+      "meat"
+    ],
+    "examples": [
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく"
+      },
+      {
+        "word": "肉牛",
+        "reading": "にくぎゅう"
+      }
+    ]
+  },
+  {
+    "char": "馬",
+    "grade": 2,
+    "strokeCount": 10,
+    "kun": [
+      "うま",
+      "うま",
+      "ま"
+    ],
+    "on": [
+      "バ"
+    ],
+    "meaningsEn": [
+      "horse"
+    ],
+    "examples": [
+      {
+        "word": "下馬",
+        "reading": "げば"
+      },
+      {
+        "word": "馬頭",
+        "reading": "めず"
+      }
+    ]
+  },
+  {
+    "char": "売",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "う.る",
+      "う.れる"
+    ],
+    "on": [
+      "バイ"
+    ],
+    "meaningsEn": [
+      "sell"
+    ],
+    "examples": [
+      {
+        "word": "売出",
+        "reading": "うりだし"
+      },
+      {
+        "word": "売春",
+        "reading": "ばいしゅん"
+      }
+    ]
+  },
+  {
+    "char": "買",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "か.う"
+    ],
+    "on": [
+      "バイ"
+    ],
+    "meaningsEn": [
+      "buy"
+    ],
+    "examples": [
+      {
+        "word": "買手",
+        "reading": "かいて"
+      },
+      {
+        "word": "買入",
+        "reading": "かいいれ"
+      }
+    ]
+  },
+  {
+    "char": "麦",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "むぎ"
+    ],
+    "on": [
+      "バク"
+    ],
+    "meaningsEn": [
+      "barley",
+      "wheat"
+    ],
+    "examples": [
+      {
+        "word": "大麦",
+        "reading": "おおむぎ"
+      },
+      {
+        "word": "麦茶",
+        "reading": "むぎちゃ"
+      }
+    ]
+  },
+  {
+    "char": "半",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "なか.ば"
+    ],
+    "on": [
+      "ハン"
+    ],
+    "meaningsEn": [
+      "half",
+      "middle",
+      "odd number",
+      "part-",
+      "semi-"
+    ],
+    "examples": [
+      {
+        "word": "半紙",
+        "reading": "はんし"
+      },
+      {
+        "word": "前半",
+        "reading": "ぜんはん"
+      }
+    ]
+  },
+  {
+    "char": "番",
+    "grade": 2,
+    "strokeCount": 12,
+    "kun": [
+      "つが.い"
+    ],
+    "on": [
+      "バン"
+    ],
+    "meaningsEn": [
+      "number in a series",
+      "turn"
+    ],
+    "examples": [
+      {
+        "word": "番頭",
+        "reading": "ばんとう"
+      },
+      {
+        "word": "番茶",
+        "reading": "ばんちゃ"
+      }
+    ]
+  },
+  {
+    "char": "父",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "ちち"
+    ],
+    "on": [
+      "フ"
+    ],
+    "meaningsEn": [
+      "father"
+    ],
+    "examples": [
+      {
+        "word": "父親",
+        "reading": "ちちおや"
+      },
+      {
+        "word": "家父",
+        "reading": "かふ"
+      }
+    ]
+  },
+  {
+    "char": "風",
+    "grade": 2,
+    "strokeCount": 9,
+    "kun": [
+      "かざ",
+      "かぜ"
+    ],
+    "on": [
+      "フ",
+      "フウ"
+    ],
+    "meaningsEn": [
+      "air",
+      "manner",
+      "style",
+      "wind"
+    ],
+    "examples": [
+      {
+        "word": "川風",
+        "reading": "かわかぜ"
+      },
+      {
+        "word": "新風",
+        "reading": "しんぷう"
+      }
+    ]
+  },
+  {
+    "char": "分",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "わ.かつ",
+      "わ.かる",
+      "わ.かれる",
+      "わ.け",
+      "わ.ける"
+    ],
+    "on": [
+      "フン",
+      "ブ",
+      "ブン"
+    ],
+    "meaningsEn": [
+      "1%",
+      "chances",
+      "degree",
+      "duty",
+      "know",
+      "minute of time",
+      "one's lot",
+      "part",
+      "rate",
+      "segment",
+      "shaku/100",
+      "share",
+      "understand"
+    ],
+    "examples": [
+      {
+        "word": "分校",
+        "reading": "ぶんこう"
+      },
+      {
+        "word": "分母",
+        "reading": "ぶんぼ"
+      }
+    ]
+  },
+  {
+    "char": "聞",
+    "grade": 2,
+    "strokeCount": 14,
+    "kun": [
+      "き.く",
+      "き.こえる"
+    ],
+    "on": [
+      "ブン",
+      "モン"
+    ],
+    "meaningsEn": [
+      "ask",
+      "hear",
+      "listen"
+    ],
+    "examples": [
+      {
+        "word": "百聞",
+        "reading": "ひゃくぶん"
+      },
+      {
+        "word": "新聞",
+        "reading": "しんぶん"
+      }
+    ]
+  },
+  {
+    "char": "米",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "こめ",
+      "よね"
+    ],
+    "on": [
+      "ベイ",
+      "マイ",
+      "メエトル"
+    ],
+    "meaningsEn": [
+      "USA",
+      "metre",
+      "rice"
+    ],
+    "examples": [
+      {
+        "word": "米人",
+        "reading": "べいじん"
+      },
+      {
+        "word": "南米",
+        "reading": "なんべい"
+      }
+    ]
+  },
+  {
+    "char": "歩",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "あゆ.む",
+      "ある.く"
+    ],
+    "on": [
+      "フ",
+      "ブ",
+      "ホ"
+    ],
+    "meaningsEn": [
+      "counter for steps",
+      "walk"
+    ],
+    "examples": [
+      {
+        "word": "歩数",
+        "reading": "ほすう"
+      },
+      {
+        "word": "歩く",
+        "reading": "あるく"
+      }
+    ]
+  },
+  {
+    "char": "母",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "はは",
+      "も"
+    ],
+    "on": [
+      "ボ"
+    ],
+    "meaningsEn": [
+      "mother"
+    ],
+    "examples": [
+      {
+        "word": "空母",
+        "reading": "くうぼ"
+      },
+      {
+        "word": "母校",
+        "reading": "ぼこう"
+      }
+    ]
+  },
+  {
+    "char": "方",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "かた",
+      "がた",
+      "かた"
+    ],
+    "on": [
+      "ホウ"
+    ],
+    "meaningsEn": [
+      "alternative",
+      "direction",
+      "person"
+    ],
+    "examples": [
+      {
+        "word": "明方",
+        "reading": "あけがた"
+      },
+      {
+        "word": "左方",
+        "reading": "さほう"
+      }
+    ]
+  },
+  {
+    "char": "北",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "きた"
+    ],
+    "on": [
+      "ホク"
+    ],
+    "meaningsEn": [
+      "north"
+    ],
+    "examples": [
+      {
+        "word": "北上",
+        "reading": "ほくじょう"
+      },
+      {
+        "word": "西北",
+        "reading": "せいほく"
+      }
+    ]
+  },
+  {
+    "char": "毎",
+    "grade": 2,
+    "strokeCount": 6,
+    "kun": [
+      "ごと.に",
+      "ごと"
+    ],
+    "on": [
+      "マイ"
+    ],
+    "meaningsEn": [
+      "every"
+    ],
+    "examples": [
+      {
+        "word": "毎日",
+        "reading": "まいにち"
+      },
+      {
+        "word": "毎朝",
+        "reading": "まいあさ"
+      }
+    ]
+  },
+  {
+    "char": "妹",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "いもうと"
+    ],
+    "on": [
+      "マイ"
+    ],
+    "meaningsEn": [
+      "younger sister"
+    ],
+    "examples": [
+      {
+        "word": "姉妹",
+        "reading": "しまい"
+      },
+      {
+        "word": "弟妹",
+        "reading": "ていまい"
+      }
+    ]
+  },
+  {
+    "char": "万",
+    "grade": 2,
+    "strokeCount": 3,
+    "kun": [
+      "よろず"
+    ],
+    "on": [
+      "バン",
+      "マン"
+    ],
+    "meaningsEn": [
+      "10,000",
+      "ten thousand"
+    ],
+    "examples": [
+      {
+        "word": "数万",
+        "reading": "すうまん"
+      },
+      {
+        "word": "万里",
+        "reading": "ばんり"
+      }
+    ]
+  },
+  {
+    "char": "明",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "あ.け",
+      "あ.かす",
+      "あ.かり",
+      "あ.く",
+      "あ.くる",
+      "あ.ける",
+      "あか.らむ",
+      "あか.るい",
+      "あか.るむ",
+      "あき.らか"
+    ],
+    "on": [
+      "ミョウ",
+      "ミン",
+      "メイ"
+    ],
+    "meaningsEn": [
+      "bright",
+      "light"
+    ],
+    "examples": [
+      {
+        "word": "明方",
+        "reading": "あけがた"
+      },
+      {
+        "word": "明年",
+        "reading": "みょうねん"
+      }
+    ]
+  },
+  {
+    "char": "鳴",
+    "grade": 2,
+    "strokeCount": 14,
+    "kun": [
+      "な.く",
+      "な.らす",
+      "な.る"
+    ],
+    "on": [
+      "メイ"
+    ],
+    "meaningsEn": [
+      "bark",
+      "chirp",
+      "cry",
+      "echo",
+      "honk",
+      "ring",
+      "sound"
+    ],
+    "examples": [
+      {
+        "word": "鳴子",
+        "reading": "なるこ"
+      },
+      {
+        "word": "鳴り",
+        "reading": "なり"
+      }
+    ]
+  },
+  {
+    "char": "毛",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "け"
+    ],
+    "on": [
+      "モウ"
+    ],
+    "meaningsEn": [
+      "down",
+      "feather",
+      "fur",
+      "hair"
+    ],
+    "examples": [
+      {
+        "word": "赤毛",
+        "reading": "あかげ"
+      },
+      {
+        "word": "毛頭",
+        "reading": "もうとう"
+      }
+    ]
+  },
+  {
+    "char": "門",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "かど",
+      "と"
+    ],
+    "on": [
+      "モン"
+    ],
+    "meaningsEn": [
+      "counter for cannons",
+      "gate"
+    ],
+    "examples": [
+      {
+        "word": "門戸",
+        "reading": "もんこ"
+      },
+      {
+        "word": "同門",
+        "reading": "どうもん"
+      }
+    ]
+  },
+  {
+    "char": "夜",
+    "grade": 2,
+    "strokeCount": 8,
+    "kun": [
+      "よ",
+      "よる"
+    ],
+    "on": [
+      "ヤ"
+    ],
+    "meaningsEn": [
+      "evening",
+      "night"
+    ],
+    "examples": [
+      {
+        "word": "昼夜",
+        "reading": "ちゅうや"
+      },
+      {
+        "word": "月夜",
+        "reading": "つきよ"
+      }
+    ]
+  },
+  {
+    "char": "野",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "の",
+      "の"
+    ],
+    "on": [
+      "ショ",
+      "ヤ"
+    ],
+    "meaningsEn": [
+      "civilian life",
+      "field",
+      "plains",
+      "rustic"
+    ],
+    "examples": [
+      {
+        "word": "野べ",
+        "reading": "のべ"
+      },
+      {
+        "word": "野手",
+        "reading": "やしゅ"
+      }
+    ]
+  },
+  {
+    "char": "友",
+    "grade": 2,
+    "strokeCount": 4,
+    "kun": [
+      "とも"
+    ],
+    "on": [
+      "ユウ"
+    ],
+    "meaningsEn": [
+      "friend"
+    ],
+    "examples": [
+      {
+        "word": "友人",
+        "reading": "ゆうじん"
+      },
+      {
+        "word": "学友",
+        "reading": "がくゆう"
+      }
+    ]
+  },
+  {
+    "char": "用",
+    "grade": 2,
+    "strokeCount": 5,
+    "kun": [
+      "もち.いる"
+    ],
+    "on": [
+      "ヨウ"
+    ],
+    "meaningsEn": [
+      "business",
+      "employ",
+      "service",
+      "use",
+      "utilize"
+    ],
+    "examples": [
+      {
+        "word": "社用",
+        "reading": "しゃよう"
+      },
+      {
+        "word": "日用",
+        "reading": "にちよう"
+      }
+    ]
+  },
+  {
+    "char": "曜",
+    "grade": 2,
+    "strokeCount": 18,
+    "kun": [],
+    "on": [
+      "ヨウ"
+    ],
+    "meaningsEn": [
+      "weekday"
+    ],
+    "examples": [
+      {
+        "word": "金曜",
+        "reading": "きんよう"
+      },
+      {
+        "word": "月曜",
+        "reading": "げつよう"
+      }
+    ]
+  },
+  {
+    "char": "来",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "き",
+      "き.たす",
+      "き.たる",
+      "きた.す",
+      "きた.る",
+      "く.る",
+      "こ"
+    ],
+    "on": [
+      "タイ",
+      "ライ"
+    ],
+    "meaningsEn": [
+      "become",
+      "cause",
+      "come",
+      "due",
+      "next"
+    ],
+    "examples": [
+      {
+        "word": "来場",
+        "reading": "らいじょう"
+      },
+      {
+        "word": "遠来",
+        "reading": "えんらい"
+      }
+    ]
+  },
+  {
+    "char": "里",
+    "grade": 2,
+    "strokeCount": 7,
+    "kun": [
+      "さと"
+    ],
+    "on": [
+      "リ"
+    ],
+    "meaningsEn": [
+      "league",
+      "parent's home",
+      "ri",
+      "village"
+    ],
+    "examples": [
+      {
+        "word": "人里",
+        "reading": "ひとざと"
+      },
+      {
+        "word": "万里",
+        "reading": "ばんり"
+      }
+    ]
+  },
+  {
+    "char": "理",
+    "grade": 2,
+    "strokeCount": 11,
+    "kun": [
+      "ことわり"
+    ],
+    "on": [
+      "リ"
+    ],
+    "meaningsEn": [
+      "arrangement",
+      "justice",
+      "logic",
+      "reason",
+      "truth"
+    ],
+    "examples": [
+      {
+        "word": "地理",
+        "reading": "ちり"
+      },
+      {
+        "word": "合理",
+        "reading": "ごうり"
+      }
+    ]
+  },
+  {
+    "char": "話",
+    "grade": 2,
+    "strokeCount": 13,
+    "kun": [
+      "はな.す",
+      "はなし"
+    ],
+    "on": [
+      "ワ"
+    ],
+    "meaningsEn": [
+      "tale",
+      "talk"
+    ],
+    "examples": [
+      {
+        "word": "長話",
+        "reading": "ながばなし"
+      },
+      {
+        "word": "手話",
+        "reading": "しゅわ"
+      }
+    ]
+  }
+]
